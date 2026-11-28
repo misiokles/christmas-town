@@ -5,13 +5,13 @@
 		
 		"texts" :
 		{
-			"name" : "Dominick",
-			"biography" : "Dominick is a donkey who helps Santa Claus bring presents to children in Italy because the reindeer cannot climb Italy's hills. When Santa visits his paisons, With Dominick he'll be.",
+			"name" : "多米尼克",
+			"biography" : "多米尼克是一位帮助圣诞老人为意大利的孩子们带来礼物的驴子，因为驯鹿不能攀登意大利的山丘。当圣诞老人要拜访帕蓬斯时，带着多米尼克就行。",
 			"specialty" :
 			{
-				"description" : "Bonus of Donkeys",
-				"tooltip" : "величение параметров атак??защиты ƒухо?ќкеана ?јссидо?за каждый уровен? достигнуты?посл?4-го.",
-				"name" : "Donkeys"
+				"description" : "达到3级以后提高雪驴、黑驴或白驴的攻击力与防御力。",
+				"tooltip" : "生物强化：雪驴",
+				"name" : "雪驴"
 			}
 		},
 		"images" :
@@ -52,8 +52,9 @@
 			}
 		],
 		
-		"specialty" : {
+		"specialty": //donkey
+		{
 			"creature" : "donkey"
-		}
+		} 
 	}
 }

@@ -1,7 +1,7 @@
 {
 	"snowman" :
 	{
-		"name" : "Snowman",
+		"name" : "雪人",
 		"animation" :
 		{
 			"battle" : 
@@ -14,7 +14,7 @@
 		"mapObject" : { "templates" : { "default" : { "animation" : "christmas/mapHeroSnowman" } } },
 		"affinity": "magic",
 		"defaultTavern" : 5,
-		"commander" : "christmasgremlin",
+		"commander" : "christmasgremlinalpha",
 		
 		"faction" : "christmas",
 

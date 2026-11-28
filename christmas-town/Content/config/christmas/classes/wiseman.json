@@ -1,7 +1,7 @@
 {
 	"wiseman" : 
 	{
-		"name" : "Wiseman",
+		"name" : "智者",
 		"animation" :
 		{
 			"battle" : 
@@ -14,7 +14,7 @@
 		"mapObject" : { "templates" : { "default" : { "animation" : "christmas/mapHeroWiseman" } } },
 		"affinity": "might",
 		"defaultTavern" : 5,
-		"commander" : "santaacolyte",
+		"commander" : "santaacolytealpha",
 
 		"faction" : "christmas",
 

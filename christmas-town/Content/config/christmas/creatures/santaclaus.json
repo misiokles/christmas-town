@@ -3,8 +3,8 @@
 	{
 		"name" :
 		{
-			"plural" : "Santa Clauses",
-			"singular" : "Santa Claus"
+			"plural" : "圣诞老人",
+			"singular" : "圣诞老人"
 		},
 		"advMapAmount" :
 		{
@@ -12,12 +12,12 @@
 			"min" : 4
 		},
 		"faction" : "christmas",
-		"upgrades":
-		[
-			"mastersanta"
-		],
-		"aiValue" : 4500,
-		"fightValue" : 4500,
+//		"upgrades":
+//		[
+//			"mastersanta"
+//		],
+		"aiValue" : 9000,
+		"fightValue" : 9000,
 		"attack" : 28,
 		"defense" : 24,
 		"damage" :
@@ -46,7 +46,7 @@
 			{
 				"walk" : 1,
 				"attack" : 1,
-				"idle" : 10.00
+"idle" : 10.00
 			},
 			"missile" :
 			{
@@ -76,6 +76,11 @@
 		
 		"abilities" :
 		{
+"KING2" :
+			{
+				"type" : "KING",
+				"val" : 2
+			},
 "ability1":
 			{
 				"type" : "SHOOTER"
@@ -99,8 +104,46 @@
 			},
 "ability6":
 			{
-				"type" : "HEALER"
+				"type" : "HEALER",
+				"subtype" : "spell.cure"
 			}
-		}
+		},
+		"stackExperience" :
+		[
+			{
+				"bonus" :
+				{
+					"subtype" : "primarySkill.attack",
+					"type" : "PRIMARY_SKILL"
+//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+			},	
+			{
+				"bonus" :
+				{
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+			},
+			{
+				"bonus" :
+				{
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+			},
+			{
+				"bonus" :
+				{
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+			}
+		]
 	}
 }

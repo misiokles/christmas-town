@@ -4,17 +4,14 @@
 
 	"author" : "Pointer & Macron (graphical edition) (0.94 version), Kammer (conversion to 0.99 & deleting errors) Acidchalk (1.0 graphical changes + more)",
 	"contact" : "http://www.forum.acidcave.net/profile.php?UID=2410",
-	"version" : "1.6.0",
+	"version" : "1.5",
 	"modType" : "Town",
-	"compatibility" :
-	{
-		"min" : "1.5.0"
-	},	
-	"changelog" :
-	{
-		"1.6.0"   : [ "Update to vcmi-1.5 format" ]
+	"language": "chinese",
+	"chinese": {
+		"name": "圣诞",
+		"description": "由Pointer制作的圣诞风格的新城镇，这个mod并非正式mod，所以对mod的完美性请不要过高期待。 ;)"
 	},
-
+	
 	"factions" :
 	[
 		"config/christmas/town/structures.json",
@@ -41,7 +38,10 @@
 		"config/christmas/creatures/christmastreant.json",
 		"config/christmas/creatures/santaacolyte.json",
 		"config/christmas/creatures/santaclaus.json",
-		"config/christmas/creatures/mastersanta.json"
+		"config/christmas/creatures/mastersanta.json",
+		"config/christmas/creatures/christmasfairyalpha.json",
+		"config/christmas/creatures/christmasgremlinalpha.json",
+		"config/christmas/creatures/santaacolytealpha.json"
 	],
 
 	"heroClasses" :
@@ -72,5 +72,6 @@
 		"config/christmas/heroes/grinch.json",
 		"config/christmas/heroes/snegurochka.json"
 	],
-	"objects" : [ "config/christmas/dwellings" ]
+	"objects" : [ "config/christmas/dwellings" ],
+	"spells" : [ "config/christmas/spells/moat.json" ]
 }

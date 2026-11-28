@@ -3,13 +3,13 @@
 	{
 		"name" :
 		{
-			"plural" : "Fairies",
-			"singular" : "Fairy"
+			"plural" : "仙子",
+			"singular" : "仙子"
 		},
 		"advMapAmount" :
 		{
-			"max" : 100,
-			"min" : 40
+			"max" : 50,
+			"min" : 20
 		},
 		"faction" : "christmas",
 		"upgrades":
@@ -26,13 +26,13 @@
 			"min" : 1 
 		},
 		"hitPoints" : 2,
-		"speed" : 13,
+		"speed" : 7,
 		"level" : 1,
 		"cost" :
 		{
 			"gold" : 15
 		},
-		"growth" : 40,
+		"growth" : 20,
 		"horde" : 20,
 		"graphics" :
 		{
@@ -45,8 +45,8 @@
 			{
 				"walk" : 1,
 				"attack" : 1,
-				"idle" : 10.00
-			}
+"idle" : 10.00
+			},
         },		
 		"sound" :
 		{
@@ -62,7 +62,44 @@
 "ability1":
 			{
 				"type" : "FLYING"
+			},
+		},
+		"stackExperience" :
+		[
+			{
+				"bonus" :
+				{
+					"subtype" : "primarySkill.attack",
+					"type" : "PRIMARY_SKILL",
+					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [ 0, 1, 1, 1, 1, 2, 2, 2, 2, 3 ]
+			},	
+			{
+				"bonus" :
+				{
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL",
+					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [ 1, 1, 1, 1, 2, 2, 2, 2, 3, 3 ]
+			},	
+			{
+				"bonus" :
+				{
+					"subtype" : "creatureDamageMin", //min
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [ 0, 0, 0, 1, 1, 1, 1, 2, 2, 2 ]
+			},
+			{
+				"bonus" :
+				{
+					"subtype" : "creatureDamageMax", //max
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [ 0, 0, 1, 1, 1, 1, 2, 2, 2, 2 ]
 			}
-		}
+		]
 	}
 }

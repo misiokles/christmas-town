@@ -5,13 +5,13 @@
 
 		"texts" :
 		{
-			"name" : "Melchior",
-			"biography" : "One of Three Wisemen, a Persian scholar",
+			"name" : "曼希沃",
+			"biography" : "东方三智者之一，波斯学者。",
 			"specialty" :
 			{
-				"description" : "Bonus to Intelligence",
-				"tooltip" : "{Разведка}\r\n\r\n+3 ?дальност?обзора.",
-				"name" : "Intelligence"
+				"description" : "在智力技能上每级得到5%的额外奖励。",
+				"tooltip" : "技能加成：智力",
+				"name" : "智力"
 			}
 		},
 		"images" :
@@ -50,14 +50,11 @@
 			{
 				"level" : "basic",
 				"skill" : "intelligence"
-			},
-			{
-				"level" : "basic",
-				"skill" : "scholar"
 			}
 		],
 		
-		"specialty" : {
+		"specialty": //intelligence bonus
+		{
 			"bonuses" : {
 				"intelligence" : {
 					"targetSourceType" : "SECONDARY_SKILL",

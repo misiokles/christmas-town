@@ -1,7 +1,7 @@
 {
 	"christmasspirit" :
 	{
-		"name" : "Christmas Spirit",
+		"name" : "圣灵",
 		"animation" :
 		{
 			"battle" : 
@@ -14,7 +14,7 @@
 		"mapObject" : { "templates" : { "default" : { "animation" : "christmas/mapHeroChristmasSpirit" } } },
 		"affinity": "magic",
 		"defaultTavern" : 5,
-		"commander" : "santaacolyte",
+		"commander" : "santaacolytealpha",
 		
 		"faction" : "christmas",
 

@@ -5,13 +5,13 @@
 
 		"texts" :
 		{
-			"name" : "Yule Cat",
-			"biography" : "The Yule Cat is a monster from Icelandic folklore, a huge and vicious cat said to lurk about the snowy countryside during Christmas time and eat people who have not received any new clothes to wear before Christmas Eve.",
+			"name" : "尤尔猫",
+			"biography" : "尤尔猫是来自冰岛民间传说的怪物，据说在圣诞节期间潜伏在白雪皑皑的乡村里的一只巨大而恶毒的猫妖吃掉了圣诞夜前没有收到任何新衣服的人。",
 			"specialty" :
 			{
-				"description" : "Bonus of Offense",
-				"tooltip" : "Использует заклинание Кольцо Холода ?улучшенным эффектом, основанным на уровне героя ?сравнени??уровне?цели (бону?выше пр?использовани?на слабых существа?.",
-				"name" : "Offense"
+				"description" : "在进攻术上每级得到5%的额外奖励。",
+				"tooltip" : "技能加成：进攻术",
+				"name" : "进攻术"
 			}
 		},
 		
@@ -58,7 +58,8 @@
 			}
 		],
 		
-		"specialty" : {
+		"specialty": //offense
+		{
 			"bonuses" : {
 				"offence" : {
 					"subtype" : "damageTypeMelee",

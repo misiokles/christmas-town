@@ -1,7 +1,7 @@
 {
 	"christmas" :
 	{
-		"name" : "Christmas Town",
+		"name" : "圣诞",
 		"creatureBackground" :
 		{
 			"120px" : "christmas/creature-bg-120px",
@@ -13,7 +13,7 @@
 		"town" :
 		{
 			"tavernVideo" : "tvrnRM.smk",
-			"musicTheme" : "music/factions/christmas",
+			"musicTheme" : ["music/factions/christmas"],
 			"townBackground": "christmas/town-screen/background",
 			"guildWindow": "christmas/town-screen/mage-guild",
 			"guildBackground" : "TPMAGE.bmp",
@@ -24,7 +24,7 @@
 				[ [ "marketplace", "resourceSilo" ], [ "mageGuild1", "mageGuild2", "mageGuild3", "mageGuild4", "mageGuild5" ], [ "christmasdecoration" ] ],
 				[ [ "hordeSnowfairies" , "hordeSnowfairiesUpgr" ], [ "hordeReindeers", "hordeReindeersUpgr" ] ],
 				[ [ "dwelling1" , "dwellingUpgrade1"  ], [ "dwelling2", "dwellingUpgrade2" ], [ "dwelling3", "dwellingUpgrade3", "donkeys2ndUpgr" ], [ "dwelling4", "dwellingUpgrade4" ] ],
-				[ [ "dwelling5", "dwellingUpgrade5" ], [ "dwelling6"], [ "dwelling7", "dwellingUpgrade7", "santas2ndUpgr" ] ]
+				[ [ "dwelling5", "dwellingUpgrade5" ], [ "dwelling6"], [ "dwelling7", "dwellingUpgrade7" ] ]
 			],
 			"creatures" :
 			[
@@ -34,36 +34,35 @@
 				[ "christmaslight", "christmasstar" ],
 				[ "reindeer", "santareindeer" ],
 				[ "christmastreant" ],
-				[ "santaacolyte", "santaclaus", "mastersanta" ]
+				[ "santaacolyte", "santaclaus" ]
 			],
 
 			"names" :
 			[
-				"Rovaniemi",
-				"North Pole",
-				"Christmas Wood",
-				"Sledge",
-				"Bethlehem",
-				"Christmas Stable",
-				"Manger",
-				"Falling Star",
-				"The First Noě",
-				"Jingling Bells",
-				"Mistletoe",
-				"Snegiri",
-				"Santa Home",
-				"North Villa",
-				"Ice Pool",
-				"Presentville"
+				"罗瓦涅米",
+				"北极",
+				"圣诞木",
+				"雪橇站",
+				"伯利恒",
+				"圣诞鹿场",
+				"鬼宿星",
+				"圣诞流星",
+				"诺埃",
+				"圣诞晶铃",
+				"槲寄生林",
+				"斯尼基里",
+				"圣诞之家",
+				"北地之屋",
+				"冰湖",
+				"当代城"
 
 
 		],
 
-			"moatAbility" : "castleMoat",
+			"moatAbility" : "christmasMoat",
 			"horde" : [ 0, 4 ],
 			"mageGuild" : 5,
 			"primaryResource" : "gems",
-			"warMachine" : "firstAidTent",
 			"buildingsIcons" : "christmas/town-hall.def",
 			"icons" :
 			{

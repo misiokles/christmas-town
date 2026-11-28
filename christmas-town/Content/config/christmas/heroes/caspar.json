@@ -5,13 +5,13 @@
 
 		"texts" :
 		{
-			"name" : "Caspar",
-			"biography" : "One of the Three Wisemen, the Indian scholar",
+			"name" : "卡斯帕",
+			"biography" : "东方三智者之一，印度学者。",
 			"specialty" :
 			{
-				"description" : "Starts with advanced Wisdom",
-				"tooltip" : "Starts with advanced Wisdom",
-				"name" : "Wisdom"
+				"description" : "在智慧术上每级得到5%的额外奖励。",
+				"tooltip" : "技能加成：智慧术",
+				"name" : "智慧术"
 			}
 		},
 		
@@ -45,12 +45,26 @@
 		"skills" :
 		[
 			{
-				"level" : "advanced",
+				"level" : "basic",
 				"skill" : "wisdom"
+			},
+			{
+				"level" : "basic",
+				"skill" : "scholar"
 			}
 		],
 		
-		"specialty": {}
+		"specialty": { //wisdom
+			"bonuses": {
+				"wisdom": {
+					"targetSourceType" : "SECONDARY_SKILL",
+					"type" : "MAX_LEARNABLE_SPELL_LEVEL",
+					"valueType" : "PERCENT_TO_TARGET_TYPE",
+					"val": 5,
+					"updater" : "TIMES_HERO_LEVEL"
+				}
+			}
+		}
 	}
 }
 

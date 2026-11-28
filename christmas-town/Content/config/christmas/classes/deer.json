@@ -1,7 +1,7 @@
 {
 	"deer" : 
 	{
-		"name" : "Reindeer",
+		"name" : "驯鹿",
 		"animation" :
 		{
 			"battle" : 
@@ -14,7 +14,7 @@
 		"mapObject" : { "templates" : { "default" : { "animation" : "christmas/mapHeroDeer" } } },
 		"affinity": "might",
 		"defaultTavern" : 5,
-		"commander" : "reindeer",
+		"commander" : "christmasfairyalpha",
 
 		"faction" : "christmas",
 

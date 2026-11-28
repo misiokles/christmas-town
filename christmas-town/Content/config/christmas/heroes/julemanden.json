@@ -5,13 +5,13 @@
 
 		"texts" :
 		{
-			"name" : "Julemanden",
-			"biography" : "Julemanden can be directly translated to The Yule-Man or The Christmas-man. Julemanden is a mythical character who is said to bring Christmas presents to children in Denmark on Christmas Eve. The main differences to Father Christmas is that Julemanden lives in Greenland, loves risengrod which is rice pudding with cinnamon-sugar, and a slice of butter on top, and is assisted by nisse which are the Danish version of elves.",
+			"name" : "乔鲁曼登",
+			"biography" : "Julemanden可以直接翻译成尤尔人或圣诞人。乔鲁曼登是一个神话般的人物，据说他在圣诞节前夕为丹麦的孩子们带来圣诞礼物。与圣诞老人的主要区别在于乔鲁曼登住在格陵兰，喜欢risengrod，这是一种带肉桂糖的大米布丁，上面放了一片黄油，并且得到丹麦精灵妮茜的协助。",
 			"specialty" :
 			{
-				"description" : "Bonus of First Aid",
-				"tooltip" : "{Кольцо Холода}\r\n\r\nИспользует заклинание Кольцо Холода ?улучшенным эффектом, основанным на уровне героя ?сравнени??уровне?цели (бону?выше пр?использовани?на слабых существа?.",
-				"name" : "First Aid"
+				"description" : "在急救术上每级得到5%的额外奖励。",
+				"tooltip" : "技能加成：急救术",
+				"name" : "急救术"
 			}
 		},
 		
@@ -58,7 +58,8 @@
 			}
 		],
 		
-		"specialty" : {
+		"specialty": //firstAid
+		{
 			"bonuses" : {
 				"firstAid" : {
 					"subtype" : "spell.firstAid",

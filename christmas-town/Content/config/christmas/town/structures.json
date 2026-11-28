@@ -341,15 +341,15 @@
 					"y" : 0,
 					"z" : 2
 				},
-				"santas2ndUpgr" :
-				{
-					"animation" : "christmas/town-screen/buildings/2upg7.def",
-					"area" : "christmas/town-screen/buildings-area/2upg7a.bmp",
-					"border" : "christmas/town-screen/buildings-border/2upg7b.bmp",
-					"x" : 0,
-					"y" : 0,
-					"z" : 0
-				}
+//				"santas2ndUpgr" :
+//				{
+//					"animation" : "christmas/town-screen/buildings/2upg7.def",
+//					"area" : "christmas/town-screen/buildings-area/2upg7a.bmp",
+//					"border" : "christmas/town-screen/buildings-border/2upg7b.bmp",
+//					"x" : 0,
+//					"y" : 0,
+//					"z" : 0
+//				}
 			}
 		}
 	}

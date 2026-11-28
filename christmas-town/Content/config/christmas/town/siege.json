@@ -6,10 +6,9 @@
 			"siege" :
 			{
 				"shooter" : "truesantagremlin",
-				"towerIconSmall" : "christmas/icons/arrowtowersmall",
-				"towerIconLarge" : "christmas/icons/arrowtowerslarge",
 				"imagePrefix" : "christmas/siege/sgcv",
-				
+				"towerIconSmall" : "Christmas/icons/towerSmall",
+				"towerIconLarge" : "Christmas/icons/towerLarge",
 				"gate" :
 				{
 					"arch" : { "x" : 476, "y" : 232 },

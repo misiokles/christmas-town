@@ -5,13 +5,13 @@
 
 		"texts" :
 		{
-			"name" : "Jultomten",
-			"biography" : "The tomte or nisse was believed to take care of a farmer's home and children and protect them from misfortune, in particular at night, when the housefolk were asleep.",
+			"name" : "乔特马敦",
+			"biography" : "瑞典的人们相信有一个慈祥的老神仙照顾农民家的孩子，保护他们免受不幸，特别是在夜晚，当孩子的家人睡着时。",
 			"specialty" :
 			{
-				"description" : "Starts with Advanced Luck",
-				"tooltip" : "{Кольцо Холода}\r\n\r\nИспользует заклинание Кольцо Холода ?улучшенным эффектом, основанным на уровне героя ?сравнени??уровне?цели (бону?выше пр?использовани?на слабых существа?.",
-				"name" : "Luck"
+				"description" : "在幸运术上每级得到5%的额外奖励。",
+				"tooltip" : "技能加成：幸运术",
+				"name" : "幸运术"
 			}
 		},
 		
@@ -44,11 +44,26 @@
 
 		"skills" : [
 			{
-				"level" : "advanced",
+				"level" : "basic",
 				"skill" : "luck"
+			},
+			{
+				"level" : "basic",
+				"skill" : "leadership"
 			}
 		],
-		"specialty" : {
+		
+		"specialty": //luck
+		{
+			"bonuses" : {
+				"armorer" : {
+					"type" : "LUCK",
+					"targetSourceType" : "SECONDARY_SKILL",
+					"updater" : "TIMES_HERO_LEVEL",
+					"val" : 5,
+					"valueType" : "PERCENT_TO_TARGET_TYPE"
+				}
+			}
 		}
 	}
 }

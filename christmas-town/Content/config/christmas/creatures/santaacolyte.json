@@ -3,12 +3,12 @@
 	{
 		"name" :
 		{
-			"plural" : "Santa Acolytes",
-			"singular" : "Santa Acolyte"
+			"plural" : "圣诞学徒",
+			"singular" : "圣诞学徒"
 		},
 		"advMapAmount" :
 		{
-			"max" : 9,
+			"max" : 10,
 			"min" : 4
 		},
 		"faction" : "christmas",
@@ -16,8 +16,8 @@
 		[
 			"santaclaus"
 		],
-		"aiValue" : 2500,
-		"fightValue" : 2500,
+		"aiValue" : 5000,
+		"fightValue" : 5000,
 		"attack" : 23,
 		"defense" : 18,
 		"damage" :
@@ -46,7 +46,7 @@
 			{
 				"walk" : 1,
 				"attack" : 1,
-				"idle" : 10.00
+"idle" : 10.00
 			},
 			"missile" :
 			{
@@ -76,6 +76,11 @@
 		
 		"abilities" :
 		{
+"KING2" :
+			{
+				"type" : "KING",
+				"val" : 2
+			},
 "ability1":
 			{
 				"type" : "SHOOTER"
@@ -93,6 +98,43 @@
 			{
 				"type" : "NO_MELEE_PENALTY"
 			}
-		}
+		},
+		"stackExperience" :
+		[
+			{
+				"bonus" :
+				{
+					"subtype" : "primarySkill.attack",
+					"type" : "PRIMARY_SKILL"
+//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+			},	
+			{
+				"bonus" :
+				{
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+			},
+			{
+				"bonus" :
+				{
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+			},
+			{
+				"bonus" :
+				{
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+			}
+		]
 	}
 }

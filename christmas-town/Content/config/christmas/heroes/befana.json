@@ -6,13 +6,13 @@
 
 		"texts" :
 		{
-			"name" : "Befana",
-			"biography" : "Befana is an old woman who delivers gifts to children throughout Italy on Epiphany Eve, in a similar way to Santa Claus.",
+			"name" : "贝法娜",
+			"biography" : "贝法娜是一位老妇人，她在主显节前夕向整个意大利的儿童送礼，以圣诞老人的方式。",
 			"specialty" :
 			{
-				"description" : "Bonus to Sorcery",
-				"tooltip" : "спользует заклинание ќгненный Ўа??улучшенным эффектом, основанным на уровне геро¤ ?сравнени??уровне?цели (бону?выше пр?использовани?на слабых существа?.",
-				"name" : "Sorcery"
+				"description" : "在魔力上每级得到5%的额外奖励。",
+				"tooltip" : "技能加成：魔力",
+				"name" : "魔力"
 			}
 		},
 		"images" :
@@ -59,15 +59,16 @@
 			}
 		],
 		
-		"specialty" : {
-			"bonuses" : {
-				"sorcery" : {
+		"specialty": {//sorcery bonus
+			"bonuses":
+			{
+				"sorcery": {
+					"subtype" : "any",
 					"targetSourceType" : "SECONDARY_SKILL",
 					"type" : "SPELL_DAMAGE",
-					"subtype" : "spellSchool.any",
-					"updater" : "TIMES_HERO_LEVEL",
-					"val" : 5,
-					"valueType" : "PERCENT_TO_TARGET_TYPE"
+					"valueType" : "PERCENT_TO_TARGET_TYPE",
+					"val": 5,
+					"updater" : "TIMES_HERO_LEVEL"
 				}
 			}
 		}

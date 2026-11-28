@@ -3,8 +3,8 @@
 	{
 		"name" :
 		{
-			"plural" : "Donkeys",
-			"singular" : "Donkey"
+			"plural" : "雪驴",
+			"singular" : "雪驴"
 		},
 		"advMapAmount" :
 		{
@@ -45,8 +45,8 @@
 			{
 				"walk" : 1,
 				"attack" : 1,
-				"idle" : 10.00
-			}
+"idle" : 10.00
+			},
         },
 		"sound" :
 		{
@@ -67,6 +67,43 @@
 			{
 				"type" : "FEARLESS"
 			}
-		}
+		},
+		"stackExperience" :
+		[
+			{
+				"bonus" :
+				{
+					"subtype" : "primarySkill.attack",
+					"type" : "PRIMARY_SKILL"
+//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 5 ]
+			},	
+			{
+				"bonus" :
+				{
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 5 ]
+			},
+			{
+				"bonus" :
+				{
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+			},
+			{
+				"bonus" :
+				{
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+			}
+		]
 	}
 }

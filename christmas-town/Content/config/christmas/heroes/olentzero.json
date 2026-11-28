@@ -5,13 +5,13 @@
 
 		"texts" :
 		{
-			"name" : "Olentzero",
-			"biography" : "Olentzero comes to town late at night on the 24th of December to drop off presents for children.",
+			"name" : "奥伦杰罗",
+			"biography" : "巴斯克的奥伦杰罗每年十二月二十四号深夜来到城里，为孩子送礼。",
 			"specialty" :
 			{
-				"description" : "Bonus of Christmas Lights",
-				"tooltip" : "Увеличение параметров атак??защиты Жриц Мо? ?Заклинательниц за каждый уровен? достигнуты?посл?5-го.",
-				"name" : "Christmas Lights"
+				"description" : "达到4级以后提高圣诞灵光或圣诞星光的攻击力与防御力。",
+				"tooltip" : "生物强化：圣诞灵光",
+				"name" : "圣诞灵光"
 			}
 		},
 		
@@ -26,18 +26,18 @@
 		"army" :
 		[
 			{
-				"creature" : "christmaslight",
-				"max" : 4,
-				"min" : 2
+				"creature" : "fairy",
+				"max" : 30,
+				"min" : 20
+			},
+			{
+				"creature" : "christmasgremlin",
+				"max" : 10,
+				"min" : 8
 			},
 			{
 				"creature" : "christmaslight",
-				"max" : 3,
-				"min" : 1
-			},
-			{
-				"creature" : "christmaslight",
-				"max" : 1,
+				"max" : 2,
 				"min" : 1
 			}
 		],
@@ -54,7 +54,8 @@
 			}
 		],
 		
-		"specialty" : {
+		"specialty": //christmaslight
+		{
 			"creature" : "christmaslight"
 		}
 	}

@@ -2,7 +2,7 @@
 	"core:creatureGeneratorCommon" : {
 		"types" : {
 			"dwelling1" : {
-				"name" : "Christmas Lantern",
+				"name" : "圣诞彩灯",
 				"creatures" : [[ "fairy" ]],
 				"templates" : {
 					"default" : {
@@ -12,7 +12,7 @@
 				}
 			},
 			"dwelling2" : {
-				"name" : "Snowman",
+				"name" : "雪人",
 				"creatures" : [[ "christmasgremlin" ]],
 				"templates" : {
 					"default" : {
@@ -23,7 +23,7 @@
 				}
 			},
 			"dwelling3" : {
-				"name" : "Shed",
+				"name" : "驴棚",
 				"creatures" : [[ "donkey" ]],
 				"templates" : {
 					"default" : {	
@@ -33,7 +33,7 @@
 				}
 			},
 			"dwelling4" : {
-				"name" : "Star of Bethlehem",
+				"name" : "伯利恒之星",
 				"creatures" : [[ "christmaslight" ]],
 				"templates" : {
 					"default" : {
@@ -43,7 +43,7 @@
 				}
 			},
 			"dwelling5" : {
-				"name" : "Reindeer Team",
+				"name" : "驯鹿团队",
 				"creatures" : [[ "reindeer" ]],
 				"guards" : true,
 				"templates" : {
@@ -54,7 +54,7 @@
 				}
 			},
 			"dwelling6" : {
-				"name" : "Christmas Tree",
+				"name" : "圣诞树",
 				"creatures" : [[ "christmastreant" ]],
 				"guards" : true,
 				"templates" : {
@@ -65,7 +65,7 @@
 				}
 			},
 			"dwelling7" : {
-				"name" : "Santa's Sleigh",
+				"name" : "圣诞雪橇",
 				"creatures" : [[ "santaacolyte" ]],
 				"guards" : true,
 				"templates" : {

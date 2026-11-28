@@ -3,17 +3,17 @@
 	{
 		"name" :
 		{
-			"plural" : "White Donkeys",
-			"singular" : "White Donkey"
+			"plural" : "白驴",
+			"singular" : "白驴"
 		},
 		"advMapAmount" :
 		{
-			"max" : 25,
+			"max" : 20,
 			"min" : 12
 		},
 		"faction" : "christmas",
-		"aiValue" : 175,
-		"fightValue" : 175,
+		"aiValue" : 350,
+		"fightValue" : 350,
 		"attack" : 8,
 		"defense" : 8,
 		"damage" :
@@ -41,8 +41,8 @@
 			{
 				"walk" : 1,
 				"attack" : 1,
-				"idle" : 10.00
-			}
+				"idle" : 10.00,
+			},
 		},
 		"sound" :
 		{
@@ -66,8 +66,45 @@
 "ability3":
 			{
 				"type" : "SPELL_IMMUNITY",
-				"subtype" : "spell.slow"
+				"subtype" : "spell.slow" //Slow
 			}
-		}
+		},
+		"stackExperience" :
+		[
+			{
+				"bonus" :
+				{
+					"subtype" : "primarySkill.attack",
+					"type" : "PRIMARY_SKILL"
+//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 5 ]
+			},	
+			{
+				"bonus" :
+				{
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 5 ]
+			},
+			{
+				"bonus" :
+				{
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+			},
+			{
+				"bonus" :
+				{
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+			}
+		]
 	}
 }

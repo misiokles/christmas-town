@@ -5,13 +5,13 @@
 
 		"texts" :
 		{
-			"name" : "Rudolph",
-			"biography" : "Rudolph the Red-Nosed Reindeer is Santa's 9th Reindeer. He is also the lead reindeer pulling Santa's sleigh on Christmas Eve. The luminosity of his nose is so great that it illuminates the team's path through inclement winter weather.",
+			"name" : "鲁道夫",
+			"biography" : "红鼻子驯鹿鲁道夫是圣诞老人的第9只驯鹿。他也是在圣诞节前夕拉着圣诞老人雪橇的驯鹿。他鼻子的亮度非常好，可以穿过恶劣的冬季天气照亮团队的行进路径。",
 			"specialty" :
 			{
-				"description" : "Bonus of Reindeers",
-				"tooltip" : "Увеличение параметров атак??защиты Пирато? Корсаров ?Морски?Волков за каждый уровен? достигнуты?посл?3-го.",
-				"name" : "Reindeers"
+				"description" : "达到5级以后提高驯鹿或圣诞驯鹿的攻击力与防御力。",
+				"tooltip" : "生物强化：驯鹿",
+				"name" : "驯鹿"
 			}
 		},
 		
@@ -26,14 +26,14 @@
 		"army" :
 		[
 			{
-				"creature" : "reindeer",
-				"max" : 4,
-				"min" : 4
+				"creature" : "fairy",
+				"max" : 30,
+				"min" : 20
 			},
 			{
-				"creature" : "reindeer",
-				"max" : 4,
-				"min" : 4
+				"creature" : "christmasgremlin",
+				"max" : 10,
+				"min" : 8
 			},
 			{
 				"creature" : "reindeer",
@@ -54,7 +54,8 @@
 			}
 		],
 		
-		"specialty" : {
+		"specialty": //reindeer
+		{
 			"creature" : "reindeer"
 		}
 	}

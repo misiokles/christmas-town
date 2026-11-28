@@ -6,13 +6,13 @@
 
 		"texts" :
 		{
-			"name" : "Snegurochka",
-			"biography" : "Snegurochka, or The Snow Maiden, is the granddaughter and helper of Ded Moroz during the New Year parties for children.",
+			"name" : "雪处女",
+			"biography" : "雪处女，或雪少女，是弗罗斯特父亲的孙女，在儿童新年派对期间派送礼物的助手。",
 			"specialty" :
 			{
-				"description" : "Bonus for Snow Fairies",
-				"tooltip" : "{ ристаллы}\r\n\r\n+1 кристалл каждый день",
-				"name" : "Snow Fairies"
+				"description" : "达到1级以后提高仙子或圣诞仙子的攻击力与防御力。",
+				"tooltip" : "生物强化：仙子",
+				"name" : "仙子"
 			}
 		},
 		
@@ -55,7 +55,8 @@
 			}
 		],
 		
-		"specialty" : {
+		"specialty": //fairy
+		{
 			"creature" : "fairy"
 		}
 	}

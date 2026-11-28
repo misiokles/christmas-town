@@ -5,13 +5,13 @@
 
 		"texts" :
 		{
-			"name" : "Ded Moroz",
-			"biography" : "Ded Moroz plays a role similar to that of Santa Claus. The literal translation of the name would be Old Man Frost. Ded Moroz is said to bring presents to children, however, unlike the secretive Santa Claus, the gifts are often delivered in person, at New Year's Eve parties and other New Year celebrations.",
+			"name" : "弗罗斯特父亲",
+			"biography" : "弗罗斯特父亲扮演与圣诞老人类似的角色，他名字的字面意义是霜冻老人。据说弗罗斯特父亲为孩子们带来礼物，然而，与圣诞老人不同，这些礼物通常是在除夕派对和其他新年庆祝活动上亲自送达。",
 			"specialty" :
 			{
-				"description" : "Bonus of Santas",
-				"tooltip" : "Использует заклинание Воздушны?Щи??улучшенным эффектом, основанным на уровне героя ?сравнени??уровне?цели (бону?выше пр?использовани?на слабых существа?.",
-				"name" : "Santas"
+				"description" : "达到7级以后提高圣诞学徒、圣诞老人或圣诞宗师的攻击力与防御力。",
+				"tooltip" : "生物强化：圣诞老人",
+				"name" : "圣诞老人"
 			}
 		},
 		
@@ -32,34 +32,31 @@
 			},
 			{
 				"creature" : "christmasgremlin",
-				"max" : 12,
-				"min" : 7
+				"max" : 10,
+				"min" : 8
 			},
 			{
-				"creature" : "reindeer",
-				"max" : 3,
-				"min" : 3
+				"creature" : "donkey",
+				"max" : 6,
+				"min" : 4
 			}
 		],
 
 		"skills" :
 		[
 			{
-				"level" : "advanced",
+				"level" : "basic",
 				"skill" : "diplomacy"
 			},
 			{
 				"level" : "basic",
 				"skill" : "sorcery"
-			},
-			{
-				"level" : "expert",
-				"skill" : "estates"
 			}
 		],
 		
-		"specialty" : {
+		"specialty": //santaacolyte
+		{
 			"creature" : "santaacolyte"
-		}
+		} 
 	}
 }

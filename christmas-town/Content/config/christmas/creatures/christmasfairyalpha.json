@@ -1,0 +1,112 @@
+{
+	"christmasfairyalpha":
+	{
+		"name" :
+		{
+			"plural" : "圣诞仙女",
+			"singular" : "圣诞仙女"
+		},
+		"advMapAmount" :
+		{
+			"max" : 25,
+			"min" : 16
+		},
+		"faction" : "neutral",
+		"special" : true,
+		"aiValue" : 1000,
+		"fightValue" : 1000,
+		"attack" : 5,
+		"defense" : 5,
+		"damage" :
+		{
+			"max" : 10,
+			"min" : 10 
+		},
+		"hitPoints" : 50,
+		"speed" : 5,
+		"shots" : 24,
+		"level" : 0,
+		"cost" :
+		{
+			"gold" : 140
+		},
+		"growth" : 9,
+		"hasDoubleWeek": false,
+		"horde" : 6,
+		"graphics" :
+		{
+			"animation" : "christmas/battle/christmasfairy.def",
+//			"map" : "christmas/map/achristmasfairy.def",
+			"iconSmall" : "christmas/iconsSmall/CPRSchristmasfairy.bmp",
+			"iconLarge" : "christmas/iconsBig/CPrLchristmasfairy.bmp",
+			"timeBetweenFidgets" : 1,
+			"missile" :
+			{
+				"projectile" : "PMAGEX.def",
+				"offset" :
+				{
+					"upperX" : 41,
+					"upperY" : -92,
+					"middleX" : 58,
+					"middleY" : -79,
+					"lowerX" : 29,
+					"lowerY" : -14
+				},
+				"attackClimaxFrame" : 8,
+				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+			},
+			"animationTime" :
+			{
+				"walk" : 1,
+				"attack" : 1,
+"idle" : 10.00
+			},
+        },		
+		"sound" :
+		{
+			"attack" : "christmas/sprtATTK.wav",
+			"defend" : "christmas/sprtDFND.wav",
+			"killed" : "christmas/sprtKILL.wav",
+			"move" : "christmas/sprtMOVE.wav",
+			"wince" : "christmas/sprtWNCE.wav"
+		},
+		
+		"abilities" :
+		{
+		"canShoot" :
+			{
+				"type" : "SHOOTER"
+			},
+			"magicResistance" :
+			{
+				"type" : "MAGIC_RESISTANCE",
+				"val" : 5
+			},
+			"castsAmount" :
+			{
+				"type" : "CASTS",
+				"val" : 1
+			},
+			"enchant" :
+			{
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 1
+			},
+			"spellpower" :
+			{
+				"type" : "CREATURE_SPELL_POWER",
+				"val" : 100
+			},
+			"canCast" :
+			{
+				"type" : "SPELLCASTER",
+				"subtype" : "spell.prayer",
+				"val" : 3
+			},
+			"noMeleePenalty" :
+			{
+				"type" : "NO_MELEE_PENALTY"
+			}
+		}
+	}
+}

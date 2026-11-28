@@ -5,13 +5,13 @@
 
 		"texts" :
 		{
-			"name" : "Frosty",
-			"biography" : "Frosty the Snowman, is a fairytale, they say. He was made of snow, but the children know that he came to life one day. There must have been some magic in that old silk hat they found, For when they placed it on his head, he began to dance around!",
+			"name" : "弗罗斯蒂",
+			"biography" : "人们传说，雪人弗罗斯蒂是一部童话故事。他是由雪做成的，但孩子们知道他有一天会活过来。他们发现那个旧丝帽肯定有一些魔力，因为当他们把它放在弗罗斯蒂头上时，他开始跳舞！",
 			"specialty" :
 			{
-				"description" : "Bonus to Ice Bolt",
-				"tooltip" : "{ѕушка}\r\n\r\n”величение параметров атак??защиты ѕушк?за каждый уровен? достигнуты?посл?5-го.",
-				"name" : "Ice Bolt"
+				"description" : "使用霹雳寒冰魔法时效果大增，但还要取决于英雄级别与目标级别之差(目标的级别越低，效果越好)。",
+				"tooltip" : "魔法增强：霹雳寒冰",
+				"name" : "霹雳寒冰"
 			}
 		},
 		
@@ -60,13 +60,14 @@
 			}
 		],
 		
-		"specialty" : {
+		"specialty": //Ice Bolt, Solmyr-like
+		{
 			"bonuses" : {
-				"chainLightning" : {
+				"iceBolt" : {
 					"subtype" : "spell.iceBolt",
 					"type" : "SPECIAL_SPELL_LEV",
 					"updater" : "TIMES_HERO_LEVEL",
-					"val" : 3
+					"val" : 5
 				}
 			}
 		}

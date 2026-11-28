@@ -1,0 +1,112 @@
+{
+	"santaacolytealpha":
+	{
+		"name" :
+		{
+			"plural" : "圣诞助手",
+			"singular" : "圣诞助手"
+		},
+		"advMapAmount" :
+		{
+			"max" : 25,
+			"min" : 16
+		},
+		"faction" : "neutral",
+		"special" : true,
+		"aiValue" : 1000,
+		"fightValue" : 1000,
+		"attack" : 5,
+		"defense" : 5,
+		"damage" :
+		{
+			"max" : 10,
+			"min" : 10 
+		},
+		"hitPoints" : 50,
+		"speed" : 5,
+		"shots" : 24,
+		"level" : 0,
+		"cost" :
+		{
+			"gold" : 140
+		},
+		"growth" : 9,
+		"hasDoubleWeek": false,
+		"graphics" :
+		{
+			"animation" : "christmas/battle/santaacolyte.def",
+//			"map" : "christmas/map/asantaacolyte.def",
+			"iconSmall" : "christmas/iconsSmall/CPRSsantaacolyte.bmp",
+			"iconLarge" : "christmas/iconsBig/CPrLsantaacolyte.bmp",
+			"timeBetweenFidgets" : 1,
+			"animationTime" :
+			{
+				"walk" : 1,
+				"attack" : 1,
+"idle" : 10.00
+			},
+			"missile" :
+			{
+				"projectile" : "christmas/battle/projectile/santashot.DEF",
+				"attackClimaxFrame" : 7,
+				"offset" :
+				{
+					"upperX" : 41,
+					"upperY" : -92,
+					"middleX" : 58,
+					"middleY" : -79,
+					"lowerX" : 29,
+					"lowerY" : -14
+				},
+				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+			}
+        },
+		"sound" :
+		{
+			"attack" : "christmas/amagATTK.wav",
+			"defend" : "christmas/amagDFND.wav",
+			"killed" : "christmas/amagKILL.wav",
+			"move" : "christmas/amagMOVE.wav",
+			"shoot" : "christmas/amagSHOT.wav",
+			"wince" : "christmas/amagWNCE.wav"
+		},
+		
+		"abilities" :
+		{
+		"canShoot" :
+			{
+				"type" : "SHOOTER"
+			},
+			"magicResistance" :
+			{
+				"type" : "MAGIC_RESISTANCE",
+				"val" : 5
+			},
+			"castsAmount" :
+			{
+				"type" : "CASTS",
+				"val" : 1
+			},
+			"enchant" :
+			{
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 1
+			},
+			"spellpower" :
+			{
+				"type" : "CREATURE_SPELL_POWER",
+				"val" : 100
+			},
+			"canCast" :
+			{
+				"type" : "SPELLCASTER",
+				"subtype" : "spell.frenzy",
+				"val" : 3
+			},
+			"noMeleePenalty" :
+			{
+				"type" : "NO_MELEE_PENALTY"
+			}
+		}
+	}
+}

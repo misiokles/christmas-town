@@ -1,7 +1,7 @@
 {
 	"yulecat" : 
 	{
-		"name" : "Yule Cat",
+		"name" : "尤尔猫",
 		"animation" :
 		{
 			"battle" : 
@@ -14,7 +14,7 @@
 		"mapObject" : { "templates" : { "default" : { "animation" : "christmas/mapHeroYulecat" } } },
 		"affinity": "might",
 		"defaultTavern" : 5,
-		"commander" : "christmasfairy",
+		"commander" : "christmasgremlinalpha",
 
 		"faction" : "christmas",
 

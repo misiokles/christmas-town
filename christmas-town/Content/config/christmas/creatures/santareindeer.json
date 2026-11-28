@@ -3,17 +3,17 @@
 	{
 		"name" :
 		{
-			"plural" : "Santa Reindeers",
-			"singular" : "Santa Reindeer"
+			"plural" : "圣诞驯鹿",
+			"singular" : "圣诞驯鹿"
 		},
 		"advMapAmount" :
 		{
-			"max" : 14,
-			"min" : 6
+			"max" : 12,
+			"min" : 8
 		},
 		"faction" : "christmas",
-		"aiValue" : 400,
-		"fightValue" : 400,
+		"aiValue" : 800,
+		"fightValue" : 800,
 		"attack" : 12,
 		"defense" : 12,
 		"damage" :
@@ -42,8 +42,8 @@
 			{
 				"walk" : 1,
 				"attack" : 1,
-				"idle" : 10.00
-			}
+"idle" : 10.00
+			},
         },
 		"sound" :
 		{
@@ -80,6 +80,43 @@
 				"val" : 1,
 				"valueType" : "INDEPENDENT_MAX"
 			}
-		}
+		},
+		"stackExperience" :
+		[
+			{
+				"bonus" :
+				{
+					"subtype" : "primarySkill.attack",
+					"type" : "PRIMARY_SKILL"
+//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [ 1, 1, 2, 3, 4, 5, 5, 6, 7, 8 ]
+			},	
+			{
+				"bonus" :
+				{
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [ 1, 2, 3, 3, 4, 4, 6, 6, 7, 8 ]
+			},
+			{
+				"bonus" :
+				{
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [ 1, 2, 2, 3, 4, 4, 5, 6, 7, 7 ]
+			},
+			{
+				"bonus" :
+				{
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [ 0, 1, 2, 3, 3, 4, 5, 6, 6, 7 ]
+			}
+		]
 	}
 }

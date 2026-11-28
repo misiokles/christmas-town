@@ -6,13 +6,13 @@
 		
 		"texts" :
 		{
-			"name" : "Frau Berta",
-			"biography" : "Berta was once known as a goddess in Southern Germanic paganism in the Alpine countries. Her name means the bright one and is probably related to the name Berchtentag, meaning the feast of the Epiphany.",
+			"name" : "贝塔夫人",
+			"biography" : "贝塔夫人曾是德国南部阿尔卑斯异教国家的女神。她名字的意思是光明者，可能与Berchtentag这个名字有亲缘关系，意思是主显节的盛宴。",
 			"specialty" :
 			{
-				"description" : "Increases the scouting range by 1 for every 6 levels of the hero.",
-				"tooltip" : "Secondary Skill Bonus: Scouting",
-				"name" : "Scouting"
+				"description" : "英雄冒险地图视野半径+3。",
+				"tooltip" : "技能加成：侦查术",
+				"name" : "侦察术"
 			}
 		},
 
@@ -50,17 +50,14 @@
 			}
 		],
 		
-		"specialty" : {
-			"bonuses" : {
-                "sight" : {
-					"type" : "SIGHT_RADIUS",
-					"val" : 0,
-					"valueType" : "BASE_NUMBER",
-                    "updater" : {
-                        "parameters" : [6],
-                        "type" : "GROWS_WITH_LEVEL"
-                    }
-				}	
+		"specialty": //+3 tiles sight radius
+		{
+			"bonuses":
+			{
+				"sight": {
+					"type": "SIGHT_RADIUS",
+					"val": 3
+				}
 			}
 		}
 	}

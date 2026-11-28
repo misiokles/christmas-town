@@ -3,17 +3,17 @@
 	{
 		"name" :
 		{
-			"plural" : "True Santa Gremlins",
-			"singular" : "True Santa Gremlin"
+			"plural" : "圣诞妖精",
+			"singular" : "圣诞妖精"
 		},
 		"advMapAmount" :
 		{
-			"max" : 30,
-			"min" : 15
+			"max" : 25,
+			"min" : 16
 		},
 		"faction" : "christmas",
-		"aiValue" : 125,
-		"fightValue" : 127,
+		"aiValue" : 250,
+		"fightValue" : 254,
 		"attack" : 4,
 		"defense" : 6,
 		"damage" :
@@ -29,7 +29,7 @@
 		{
 			"gold" : 145
 		},
-		"growth" : 12,
+		"growth" : 9,
 		"graphics" :
 		{
 			"animation" : "christmas/battle/truesantagremlin.def",
@@ -41,7 +41,7 @@
 			{
 				"walk" : 1,
 				"attack" : 1,
-				"idle" : 10.00
+"idle" : 10.00,
 				
 			},
 			"missile" :
@@ -82,10 +82,76 @@
 			},
 "ability3":
 			{
-				"type" : "SPELL_DAMAGE_REDUCTION",
 				"subtype" : "any",
+				"type" : "SPELL_DAMAGE_REDUCTION",
 				"val" : 100
-			}
-		}
+			},
+//"ability3":
+//			{
+//				"type" : "SPELL_AFTER_ATTACK",
+//				"subtype" : 16, //Ice Bolt
+//				"val" : 10,
+//				"addInfo" : 1000 //basic, only when shooting
+//			}
+		},
+		"stackExperience" :
+		[
+			{
+				"bonus" :
+				{
+					"subtype" : "primarySkill.attack",
+					"type" : "PRIMARY_SKILL"
+
+				},
+				"values" : [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 5 ]
+			},	
+			{
+				"bonus" :
+				{
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+
+				},
+				"values" : [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 5 ]
+			},
+			{
+				"bonus" :
+				{
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+			},
+			{
+				"bonus" :
+				{
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
+				},
+				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+			},
+			{
+				"bonus" :
+				{
+					"type" : "STACKS_SPEED"
+				},
+				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 1 ]
+			},
+//			{
+//				"bonus" : 
+//				{
+//					"type" : "SUMMON_GUARDIANS",
+//				},
+//				"values" : [ 10, 20, 30, 40, 5, 10, 20, 30, 40, 50 ]
+//			},
+//			{
+//				"bonus" : 
+//				{
+//					"type" : "SUMMON_GUARDIANS",
+//					"subtype" : "creature.masterGremlin",
+//				},
+//				"values" : [ false, false, false, false, true, true, true, true, true, true ]
+//			}
+		]
 	}
 }
