@@ -64,7 +64,7 @@
 			{
 				"type" : "LUCK",
 				"val" : 1,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			},
 "ability3":
 			{
@@ -78,7 +78,7 @@
 			{
 				"type" : "MORALE",
 				"val" : 1,
-				"valueType" : "INDEPENDENT_MAX"
+				"valueType" : "AT_LEAST"
 			}
 		},
 		"stackExperience" :

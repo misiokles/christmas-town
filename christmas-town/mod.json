@@ -1,10 +1,16 @@
 {
+	"changelog" : {
+		"1.6" : [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
+			"Migrated Fearless to FEARFUL with AT_MOST 0."
+		]
+	},
 	"name" : "Christmas town",
 	"description" : "New town made by Pointer especially for Christmas. This mod is not really serious so don't expect perfection in every part of it ;)",
 
 	"author" : "Pointer & Macron (graphical edition) (0.94 version), Kammer (conversion to 0.99 & deleting errors) Acidchalk (1.0 graphical changes + more)",
 	"contact" : "http://www.forum.acidcave.net/profile.php?UID=2410",
-	"version" : "1.5",
+	"version" : "1.6",
 	"modType" : "Town",
 	"language": "chinese",
 	"chinese": {
