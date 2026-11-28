@@ -1,13 +1,10 @@
 {
-	"mastersanta":
-	{
-		"name" :
-		{
+	"mastersanta" : {
+		"name" : {
 			"plural" : "圣诞宗师",
 			"singular" : "圣诞宗师"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 5,
 			"min" : 2
 		},
@@ -16,40 +13,34 @@
 		"fightValue" : 18000,
 		"attack" : 38,
 		"defense" : 34,
-		"damage" :
-		{
+		"damage" : {
 			"max" : 83,
-			"min" : 68 
+			"min" : 68
 		},
 		"hitPoints" : 450,
 		"speed" : 8,
 		"shots" : 36,
 		"level" : 8,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 9000,
 			"gems" : 5
 		},
 		"growth" : 1,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "christmas/battle/mastersanta.def",
 			"map" : "christmas/map/amastersanta.def",
 			"iconSmall" : "christmas/iconsSmall/CPRSmastersanta.bmp",
 			"iconLarge" : "christmas/iconsBig/CPrLmastersanta.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
-"idle" : 10.00
+				"idle" : 10.0
 			},
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "christmas/battle/projectile/santashot.DEF",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 41,
 					"upperY" : -92,
 					"middleX" : 58,
@@ -57,11 +48,23 @@
 					"lowerX" : 29,
 					"lowerY" : -14
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
-        },
-		"sound" :
-		{
+		},
+		"sound" : {
 			"attack" : "christmas/amagATTK.wav",
 			"defend" : "christmas/amagDFND.wav",
 			"killed" : "christmas/amagKILL.wav",
@@ -69,90 +72,118 @@
 			"shoot" : "christmas/amagSHOT.wav",
 			"wince" : "christmas/amagWNCE.wav"
 		},
-		
-		"abilities" :
-		{
-"KING2" :
-			{
+
+		"abilities" : {
+			"KING2" : {
 				"type" : "KING",
 				"val" : 2
 			},
-"ability1":
-			{
+			"ability1" : {
 				"type" : "SHOOTER"
 			},
-"ability2":
-			{
+			"ability2" : {
 				"type" : "NO_DISTANCE_PENALTY"
 			},
-"ability3":
-			{
+			"ability3" : {
 				"type" : "CHANGES_SPELL_COST_FOR_ALLY",
 				"val" : 3
 			},
-"ability4":
-			{
+			"ability4" : {
 				"type" : "NO_MELEE_PENALTY"
 			},
-"ability5":
-			{
+			"ability5" : {
 				"type" : "NO_WALL_PENALTY"
 			},
-"ability6":
-			{
+			"ability6" : {
 				"type" : "HEALER",
 				"subtype" : "spell.cure"
 			},
-"ability7":
-			{
+			"ability7" : {
 				"type" : "ENCHANTER",
-				"subtype" : "spell.prayer", //Prayer
+				"subtype" : "spell.prayer" //Prayer
 			},
-"ability8":
-			{
+			"ability8" : {
 				"type" : "BLOCKS_RETALIATION"
 			},
-"ability9":
-			{
+			"ability9" : {
 				"type" : "MAGIC_MIRROR",
 				"val" : 50
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			}
 		]
 	}

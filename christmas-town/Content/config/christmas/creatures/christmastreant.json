@@ -1,13 +1,10 @@
 {
-	"christmastreant":
-	{
-		"name" :
-		{
+	"christmastreant" : {
+		"name" : {
 			"plural" : "圣诞树精",
 			"singular" : "圣诞树精"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 10,
 			"min" : 4
 		},
@@ -16,42 +13,36 @@
 		"fightValue" : 1250,
 		"attack" : 18,
 		"defense" : 26,
-		"damage" :
-		{
+		"damage" : {
 			"max" : 26,
-			"min" : 18 
+			"min" : 18
 		},
 		"hitPoints" : 140,
 		"speed" : 6,
 		"shots" : 16,
 		"level" : 6,
 		"doubleWide" : true,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 1500,
 			"wood" : 1
 		},
 		"growth" : 1,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "christmas/battle/christmastreant.def",
 			"map" : "christmas/map/achristmastreant.def",
 			"iconSmall" : "christmas/iconsSmall/CPRSchristmastreant.bmp",
 			"iconLarge" : "christmas/iconsBig/CPrLchristmastreant.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
-"idle" : 10.00
+				"idle" : 10.0
 			},
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "christmas/battle/projectile/treantshot.DEF",
-				
+
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 41,
 					"upperY" : -92,
 					"middleX" : 58,
@@ -59,11 +50,23 @@
 					"lowerX" : 29,
 					"lowerY" : -14
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
-        },
-		"sound" :
-		{
+		},
+		"sound" : {
 			"attack" : "christmas/treeATTK.wav",
 			"defend" : "christmas/treeDFND.wav",
 			"killed" : "christmas/treeKILL.wav",
@@ -71,99 +74,161 @@
 			"shoot" : "christmas/treeSHOT.wav",
 			"wince" : "christmas/treeWNCE.wav"
 		},
-		
-		"abilities" :
-		{
-"ability1":
-			{
+
+		"abilities" : {
+			"ability1" : {
 				"type" : "SHOOTER"
 			},
-"ability2":
-			{
+			"ability2" : {
 				"type" : "DEFENSIVE_STANCE",
 				"val" : 20
 			},
-"ability3":
-			{
+			"ability3" : {
 				"subtype" : "earth",
 				"type" : "SPELL_DAMAGE_REDUCTION",
 				"val" : 100
 			},
-"ability4":
-			{
+			"ability4" : {
 				"type" : "HP_REGENERATION",
 				"val" : 50
 			},
-"ability5":
-			{
+			"ability5" : {
 				"type" : "NO_MELEE_PENALTY"
 			},
-"ability6":
-			{
+			"ability6" : {
 				"type" : "SPELL_AFTER_ATTACK",
-				"subtype" : "spell.dispel", 
-				"val":10,
-				"addInfo":0
+				"subtype" : "spell.dispel",
+				"val" : 10,
+				"addInfo" : 0
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 2, 3, 3, 4, 6, 6, 7, 7, 7, 9 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 1, 2, 3, 4, 5, 6, 6, 8, 8 ]
+				"values" : [
+					2,
+					3,
+					3,
+					4,
+					6,
+					6,
+					7,
+					7,
+					7,
+					9
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					8,
+					8
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 2, 2, 2, 2, 3, 4, 6, 6, 6 ]
+				"values" : [
+					0,
+					2,
+					2,
+					2,
+					2,
+					3,
+					4,
+					6,
+					6,
+					6
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 0, 2, 2, 2, 4, 4, 5, 5, 5 ]
+				"values" : [
+					0,
+					0,
+					2,
+					2,
+					2,
+					4,
+					4,
+					5,
+					5,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 0, 0, 0, 0, 1, 1, 1, 1, 1, 2 ]
+				"values" : [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "ENEMY_DEFENCE_REDUCTION"
 				},
-				"values" : [ 4, 8, 12, 16, 20, 24, 28, 32, 36, 40 ]
+				"values" : [
+					4,
+					8,
+					12,
+					16,
+					20,
+					24,
+					28,
+					32,
+					36,
+					40
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "earth",
 					"type" : "NEGATIVE_EFFECTS_IMMUNITY"
 				},
-				"values" : [ false, false, false, false, false, false, false, false, false, true ]
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true
+				]
 			}
 		]
 	}

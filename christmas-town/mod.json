@@ -12,14 +12,13 @@
 	"contact" : "http://www.forum.acidcave.net/profile.php?UID=2410",
 	"version" : "1.6",
 	"modType" : "Town",
-	"language": "chinese",
-	"chinese": {
-		"name": "圣诞",
-		"description": "由Pointer制作的圣诞风格的新城镇，这个mod并非正式mod，所以对mod的完美性请不要过高期待。 ;)"
+	"language" : "chinese",
+	"chinese" : {
+		"name" : "圣诞",
+		"description" : "由Pointer制作的圣诞风格的新城镇，这个mod并非正式mod，所以对mod的完美性请不要过高期待。 ;)"
 	},
-	
-	"factions" :
-	[
+
+	"factions" : [
 		"config/christmas/town/structures.json",
 		"config/christmas/town/faction.json",
 		"config/christmas/town/buildings.json",
@@ -28,8 +27,7 @@
 		"config/christmas/town/siege.json"
 	],
 
-	"creatures" :
-	[
+	"creatures" : [
 		"config/christmas/creatures/fairy.json",
 		"config/christmas/creatures/christmasfairy.json",
 		"config/christmas/creatures/truesantagremlin.json",
@@ -50,17 +48,15 @@
 		"config/christmas/creatures/santaacolytealpha.json"
 	],
 
-	"heroClasses" :
-	[
+	"heroClasses" : [
 		"config/christmas/classes/christmasspirit.json",
 		"config/christmas/classes/wiseman.json",
 		"config/christmas/classes/deer.json",
-		"config/christmas/classes/yulecat.json",		
-		"config/christmas/classes/snowman.json"	
+		"config/christmas/classes/yulecat.json",
+		"config/christmas/classes/snowman.json"
 	],
 
-	"heroes" :
-	[
+	"heroes" : [
 		"config/christmas/heroes/dedmoroz.json",
 		"config/christmas/heroes/befana.json",
 		"config/christmas/heroes/jultomten.json",
@@ -78,6 +74,10 @@
 		"config/christmas/heroes/grinch.json",
 		"config/christmas/heroes/snegurochka.json"
 	],
-	"objects" : [ "config/christmas/dwellings" ],
-	"spells" : [ "config/christmas/spells/moat.json" ]
+	"objects" : [
+		"config/christmas/dwellings"
+	],
+	"spells" : [
+		"config/christmas/spells/moat.json"
+	]
 }

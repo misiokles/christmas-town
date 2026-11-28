@@ -1,13 +1,10 @@
 {
-	"christmasstar":
-	{
-		"name" :
-		{
+	"christmasstar" : {
+		"name" : {
 			"plural" : "圣诞星光",
 			"singular" : "圣诞星光"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 16,
 			"min" : 10
 		},
@@ -16,102 +13,130 @@
 		"fightValue" : 550,
 		"attack" : 6,
 		"defense" : 4,
-		"damage" :
-		{
+		"damage" : {
 			"max" : 10,
-			"min" : 6 
+			"min" : 6
 		},
 		"hitPoints" : 30,
 		"speed" : 12,
 		"level" : 4,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 425
 		},
 		"growth" : 4,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "christmas/battle/christmasstar.def",
 			"map" : "christmas/map/achristmasstar.def",
 			"iconSmall" : "christmas/iconsSmall/CPRSchristmasstar.bmp",
 			"iconLarge" : "christmas/iconsBig/CPrLchristmasstar.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
-"idle" : 10.00
-			},
-        },
-		"sound" :
-		{
+				"idle" : 10.0
+			}
+		},
+		"sound" : {
 			"attack" : "christmas/lighATTK.wav",
 			"defend" : "christmas/lighDFND.wav",
 			"killed" : "christmas/lighKILL.wav",
 			"move" : "christmas/lighMOVE.wav",
 			"wince" : "christmas/lighWNCE.wav"
 		},
-		
-		"abilities" :
-		{
-"ability1":
-			{
+
+		"abilities" : {
+			"ability1" : {
 				"type" : "NON_LIVING"
 			},
-"ability2":
-			{
+			"ability2" : {
 				"type" : "RETURN_AFTER_STRIKE"
 			},
-"ability3":
-			{
+			"ability3" : {
 				"type" : "FLYING"
 			},
-"ability4":
-			{
+			"ability4" : {
 				"type" : "BLOCKS_RETALIATION"
 			},
-"ability5":
-			{
+			"ability5" : {
 				"type" : "SPELL_AFTER_ATTACK",
 				"subtype" : "spell.blind", //Blind
 				"val" : 100
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 2, 2, 3, 4, 5, 6, 6, 7, 8 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 2, 2, 3, 4, 4, 5, 6, 7, 8 ]
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 4 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
 			}
 		]
 	}

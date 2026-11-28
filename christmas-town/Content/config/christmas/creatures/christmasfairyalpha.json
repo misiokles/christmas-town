@@ -1,13 +1,10 @@
 {
-	"christmasfairyalpha":
-	{
-		"name" :
-		{
+	"christmasfairyalpha" : {
+		"name" : {
 			"plural" : "圣诞仙女",
 			"singular" : "圣诞仙女"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 25,
 			"min" : 16
 		},
@@ -17,34 +14,29 @@
 		"fightValue" : 1000,
 		"attack" : 5,
 		"defense" : 5,
-		"damage" :
-		{
+		"damage" : {
 			"max" : 10,
-			"min" : 10 
+			"min" : 10
 		},
 		"hitPoints" : 50,
 		"speed" : 5,
 		"shots" : 24,
 		"level" : 0,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 140
 		},
 		"growth" : 9,
-		"hasDoubleWeek": false,
+		"hasDoubleWeek" : false,
 		"horde" : 6,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "christmas/battle/christmasfairy.def",
-//			"map" : "christmas/map/achristmasfairy.def",
+			//			"map" : "christmas/map/achristmasfairy.def",
 			"iconSmall" : "christmas/iconsSmall/CPRSchristmasfairy.bmp",
 			"iconLarge" : "christmas/iconsBig/CPrLchristmasfairy.bmp",
 			"timeBetweenFidgets" : 1,
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "PMAGEX.def",
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 41,
 					"upperY" : -92,
 					"middleX" : 58,
@@ -53,58 +45,61 @@
 					"lowerY" : -14
 				},
 				"attackClimaxFrame" : 8,
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			},
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
-"idle" : 10.00
-			},
-        },		
-		"sound" :
-		{
+				"idle" : 10.0
+			}
+		},
+		"sound" : {
 			"attack" : "christmas/sprtATTK.wav",
 			"defend" : "christmas/sprtDFND.wav",
 			"killed" : "christmas/sprtKILL.wav",
 			"move" : "christmas/sprtMOVE.wav",
 			"wince" : "christmas/sprtWNCE.wav"
 		},
-		
-		"abilities" :
-		{
-		"canShoot" :
-			{
+
+		"abilities" : {
+			"canShoot" : {
 				"type" : "SHOOTER"
 			},
-			"magicResistance" :
-			{
+			"magicResistance" : {
 				"type" : "MAGIC_RESISTANCE",
 				"val" : 5
 			},
-			"castsAmount" :
-			{
+			"castsAmount" : {
 				"type" : "CASTS",
 				"val" : 1
 			},
-			"enchant" :
-			{
+			"enchant" : {
 				"type" : "CREATURE_ENCHANT_POWER",
 				"val" : 1
 			},
-			"spellpower" :
-			{
+			"spellpower" : {
 				"type" : "CREATURE_SPELL_POWER",
 				"val" : 100
 			},
-			"canCast" :
-			{
+			"canCast" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.prayer",
 				"val" : 3
 			},
-			"noMeleePenalty" :
-			{
+			"noMeleePenalty" : {
 				"type" : "NO_MELEE_PENALTY"
 			}
 		}

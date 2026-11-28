@@ -1,115 +1,141 @@
 {
-	"reindeer":
-	{
-		"name" :
-		{
+	"reindeer" : {
+		"name" : {
 			"plural" : "驯鹿",
 			"singular" : "驯鹿"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 16,
 			"min" : 8
 		},
 		"faction" : "christmas",
-		"upgrades":
-		[
+		"upgrades" : [
 			"santareindeer"
 		],
 		"aiValue" : 600,
 		"fightValue" : 600,
 		"attack" : 12,
 		"defense" : 10,
-		"damage" :
-		{
+		"damage" : {
 			"max" : 18,
-			"min" : 12 
+			"min" : 12
 		},
 		"hitPoints" : 60,
 		"speed" : 8,
 		"level" : 5,
 		"doubleWide" : true,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 425
 		},
 		"growth" : 3,
 		"horde" : 2,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "christmas/battle/reindeer.def",
 			"map" : "christmas/map/areindeer.def",
 			"iconSmall" : "christmas/iconsSmall/CPRSreindeer.bmp",
 			"iconLarge" : "christmas/iconsBig/CPrLreindeer.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
-"idle" : 10.00
-			},
-        },
-		"sound" :
-		{
+				"idle" : 10.0
+			}
+		},
+		"sound" : {
 			"attack" : "christmas/unicATTK.wav",
 			"defend" : "christmas/unicDFND.wav",
 			"killed" : "christmas/unicKILL.wav",
 			"move" : "christmas/unicMOVE.wav",
 			"wince" : "christmas/unicWNCE.wav"
 		},
-		
-		"abilities" :
-		{
-"ability1":
-			{
+
+		"abilities" : {
+			"ability1" : {
 				"type" : "JOUSTING"
 			},
-"ability2":
-			{
+			"ability2" : {
 				"type" : "LUCK",
 				"val" : 1,
 				"valueType" : "AT_LEAST"
 			},
-"ability3":
-			{
+			"ability3" : {
 				"type" : "CHARGE_IMMUNITY"
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 1, 2, 3, 4, 5, 5, 6, 7, 8 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 2, 3, 3, 4, 4, 6, 6, 7, 8 ]
+				"values" : [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 2, 3, 4, 4, 5, 6, 7, 7 ]
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 2, 3, 3, 4, 5, 6, 6, 7 ]
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
 			}
 		]
 	}

@@ -1,30 +1,25 @@
 {
-	"ebenezer" :
-	{
+	"ebenezer" : {
 		"class" : "christmasspirit",
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "埃比尼泽",
 			"biography" : "斯克罗吉是一个冷漠，吝啬和贪婪的人，鄙视圣诞节和所有让人快乐的事情。他内心的寒冷冻结了他的旧面貌，冻住了他尖锐的鼻子，使他的眼睛变得红润，他瘦小的嘴唇变成蓝色，他用精细的声音精明地说出了自己的心思。他的圣诞鬼魂（过去的圣诞节幽灵，圣诞节礼物的鬼魂和未来的圣诞节幽灵）的救赎故事已成为一个耳熟能详的圣诞节故事。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "为王国每天额外提供350个金币。",
 				"tooltip" : "每天+350个金币",
 				"name" : "+350个金币"
 			}
 		},
-		
-		"images" :
-		{
+
+		"images" : {
 			"specialtySmall" : "christmas/heroes/ebenezer/spec-small.png",
 			"specialtyLarge" : "christmas/heroes/ebenezer/spec-large.png",
 			"large" : "christmas/heroes/ebenezer/portrait-large.png",
-			"small" : "christmas/heroes/ebenezer/portrait-small.png",
+			"small" : "christmas/heroes/ebenezer/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "fairy",
 				"max" : 30,
@@ -42,8 +37,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "armorer"
@@ -53,9 +47,9 @@
 				"skill" : "estates"
 			}
 		],
-		
-		"specialty": //estates
-		{
+
+		//estates
+		"specialty" : {
 			"bonuses" : {
 				"gold" : {
 					"subtype" : "resource.gold",
@@ -66,4 +60,3 @@
 		}
 	}
 }
-

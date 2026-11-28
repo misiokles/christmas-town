@@ -1,30 +1,25 @@
 {
-	"jultomten" :
-	{
+	"jultomten" : {
 		"class" : "christmasspirit",
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "乔特马敦",
 			"biography" : "瑞典的人们相信有一个慈祥的老神仙照顾农民家的孩子，保护他们免受不幸，特别是在夜晚，当孩子的家人睡着时。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在幸运术上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：幸运术",
 				"name" : "幸运术"
 			}
 		},
-		
-		"images" :
-		{
+
+		"images" : {
 			"specialtySmall" : "christmas/heroes/jultomten/spec-small.png",
 			"specialtyLarge" : "christmas/heroes/jultomten/spec-large.png",
 			"large" : "christmas/heroes/jultomten/portrait-large.png",
-			"small" : "christmas/heroes/jultomten/portrait-small.png",
+			"small" : "christmas/heroes/jultomten/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "fairy",
 				"max" : 30,
@@ -52,9 +47,9 @@
 				"skill" : "leadership"
 			}
 		],
-		
-		"specialty": //luck
-		{
+
+		//luck
+		"specialty" : {
 			"bonuses" : {
 				"armorer" : {
 					"type" : "LUCK",

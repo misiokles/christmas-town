@@ -1,30 +1,25 @@
 {
-	"balthasar" : 
-	{
+	"balthasar" : {
 		"class" : "wiseman",
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "巴尔塔萨",
 			"biography" : "东方三智者之一，阿拉伯学者。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在神秘术上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：神秘术",
 				"name" : "神秘术"
 			}
 		},
-		
-		"images" :
-		{
+
+		"images" : {
 			"specialtySmall" : "christmas/heroes/balthasar/spec-small.png",
 			"specialtyLarge" : "christmas/heroes/balthasar/spec-large.png",
 			"large" : "christmas/heroes/balthasar/portrait-large.png",
-			"small" : "christmas/heroes/balthasar/portrait-small.png",
+			"small" : "christmas/heroes/balthasar/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "fairy",
 				"max" : 30,
@@ -42,8 +37,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -53,19 +47,18 @@
 				"skill" : "mysticism"
 			}
 		],
-		
-		"specialty": { //mysticism
-			"bonuses": {
-				"mysticism":{
+
+		"specialty" : {
+			//mysticism
+			"bonuses" : {
+				"mysticism" : {
 					"targetSourceType" : "SECONDARY_SKILL",
 					"type" : "MANA_REGENERATION",
-					"val": 5,
-					"valueType": "PERCENT_TO_BASE",
+					"val" : 5,
+					"valueType" : "PERCENT_TO_BASE",
 					"updater" : "TIMES_HERO_LEVEL"
 				}
 			}
 		}
 	}
 }
-
-

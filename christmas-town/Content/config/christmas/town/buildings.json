@@ -1,28 +1,20 @@
 {
-	"christmas" :
-	{
-		"town" :
-		{
-			"buildings" :
-			{
-				"mageGuild1" :
-				{
+	"christmas" : {
+		"town" : {
+			"buildings" : {
+				"mageGuild1" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "1级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"ore" : 5,
 						"gold" : 2000
-					},
-					
+					}
 				},
-				"mageGuild2" :
-				{
+				"mageGuild2" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "2级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 4,
 						"ore" : 5,
@@ -31,15 +23,13 @@
 						"gems" : 4,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild1"
 				},
-				"mageGuild3" :
-				{
+				"mageGuild3" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "3级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 6,
 						"ore" : 5,
@@ -48,15 +38,13 @@
 						"gems" : 6,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild2"
 				},
-				"mageGuild4" :
-				{
+				"mageGuild4" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "4级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 8,
 						"ore" : 5,
@@ -65,15 +53,13 @@
 						"gems" : 8,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild3"
 				},
-				"mageGuild5" :
-				{
+				"mageGuild5" : {
 					"description" : "进入魔法行会的来访英雄可以学会其中的魔法。",
 					"name" : "5级魔法行会",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 10,
 						"ore" : 5,
@@ -82,209 +68,203 @@
 						"gems" : 10,
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "mageGuild4"
 				},
-				"tavern" :
-				{
+				"tavern" : {
 					"name" : "酒馆",
 					"description" : "酒馆可提高驻军的士气。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					
+					}
 				},
-				"fort" :
-				{
+				"fort" : {
 					"name" : "堡垒",
 					"description" : "堡垒可为你的城镇提供城墙。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"ore" : 20,
 						"gold" : 5000
-					},
-					
+					}
 				},
-				"citadel" :
-				{
+				"citadel" : {
 					"name" : "大本营",
 					"description" : "大本营不仅使生物的基本生长率提高50%，还能加强城镇的防御设施。",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 2500
 					},
-					
+
 					"upgrades" : "fort"
 				},
-				"castle" :
-				{
+				"castle" : {
 					"name" : "城堡",
 					"description" : "城堡可提供2座副箭塔以加强城镇的防御，而且还使生物的基本生长率加倍。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 10,
 						"ore" : 10,
 						"gold" : 5000
 					},
-					
+
 					"upgrades" : "citadel"
 				},
-				"villageHall" :
-				{
+				"villageHall" : {
 					"name" : "议事堂",
 					"description" : "议事堂可以让你购买城镇建筑，并每天向你提供500个金币。",
-					
+
 					"mode" : "auto"
 				},
-				"townHall" :
-				{
+				"townHall" : {
 					"name" : "内政厅",
 					"description" : "内政厅可以让你购买城镇建筑，并每天向你提供1000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 2500
 					},
-					
-					"requires" : [ "tavern" ],
+
+					"requires" : [
+						"tavern"
+					],
 					"upgrades" : "villageHall"
 				},
-				"cityHall" :
-				{
+				"cityHall" : {
 					"name" : "议会",
 					"description" : "议会可以让你购买城镇建筑并每天向你提供2000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000
 					},
-					"requires" : [ "allOf", ["mageGuild1"], ["marketplace"], ["blacksmith"] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"blacksmith"
+						]
+					],
+
 					"upgrades" : "townHall"
 				},
-				"capitol" :
-				{
+				"capitol" : {
 					"name" : "国会",
 					"description" : "国会每天向你提供4000个金币。",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 10000
 					},
-					
-					"requires" : [ "castle" ],
+
+					"requires" : [
+						"castle"
+					],
 					"upgrades" : "cityHall"
 				},
-				"marketplace" :
-				{
+				"marketplace" : {
 					"name" : "市场",
 					"description" : "市场可让你交换资源(你所拥有的市场越多，价格越便宜)。",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
-					},
-					
+					}
 				},
-				"resourceSilo" :
-				{
+				"resourceSilo" : {
 					"description" : "物资仓库每天为你额外提供1宝石。",
 					"name" : "物资仓库",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 5000
 					},
-					"produce": { "gems": 1 },
-					"requires" : [ "marketplace" ],
-					
+					"produce" : {
+						"gems" : 1
+					},
+					"requires" : [
+						"marketplace"
+					]
 				},
-				"blacksmith" :
-				{
+				"blacksmith" : {
 					"description" : "铁匠铺可向你的军队提供急救帐篷。",
 					"name" : "铁匠铺",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 1000
 					},
-					"warMachine" : "firstAidTent",
-					
+					"warMachine" : "firstAidTent"
 				},
-				"hordeSnowfairies" :
-				{
+				"hordeSnowfairies" : {
 					"description" : "圣诞花环使仙子和圣诞仙子的周产量+10。",
 					"name" : "圣诞花环",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "dwelling1"
 				},
-				"hordeSnowfairiesUpgr" :
-				{
+				"hordeSnowfairiesUpgr" : {
 					"description" : "圣诞花环使仙子和圣诞仙子的周产量+10。",
 					"name" : "圣诞花环",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 1000
 					},
-					
+
 					"upgrades" : "dwellingUpgrade1",
-					"requires" : [ "allOf", ["hordeSnowfairies"], ["dwellingUpgrade1"] ],
+					"requires" : [
+						"allOf",
+						[
+							"hordeSnowfairies"
+						],
+						[
+							"dwellingUpgrade1"
+						]
+					],
 					"mode" : "auto"
 				},
-				"christmasdecoration" :
-				{
+				"christmasdecoration" : {
 					"description" : "圣诞装饰能让你的主城变得更美。:)",
 					"name" : "圣诞装饰",
-					"cost" :
-					{
-						"gold" : 1000,
+					"cost" : {
+						"gold" : 1000
 					},
-					"requires" : [ "mageGuild2" ],
-					
+					"requires" : [
+						"mageGuild2"
+					]
 				},
-				"hordeReindeers" :
-				{
+				"hordeReindeers" : {
 					"description" : "祝福长队使驯鹿和圣诞驯鹿的周产量+2。",
 					"name" : "祝福长队",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 3000,
 						"wood" : 7,
 						"gems" : 2
 					},
-					
+
 					"upgrades" : "dwelling5"
 				},
-				"hordeReindeersUpgr" :
-				{
+				"hordeReindeersUpgr" : {
 					"description" : "祝福长队使驯鹿和圣诞驯鹿的周产量+2。",
 					"name" : "祝福长队",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 3000,
 						"wood" : 7,
 						"gems" : 2
 					},
-					
+
 					"upgrades" : "dwellingUpgrade5",
-					"requires" : [ "hordeReindeers" ],
+					"requires" : [
+						"hordeReindeers"
+					],
 					"mode" : "auto"
 				},
-				"grail" :
-				{
+				"grail" : {
 					"description" : "圣诞祝福使每周的生物产量提高50%，每天为你的王国额外提供5000个金币，并且祝你圣诞快乐！",
 					"name" : "圣诞祝福",
-					
+
 					"mode" : "grail",
-					"produce": { "gold": 5000 }
+					"produce" : {
+						"gold" : 5000
+					}
 				},
-				"dwelling1" :
-				{
+				"dwelling1" : {
 					"description" : "圣诞彩灯允许你招募仙子。",
 					"name" : "圣诞彩灯",
 					"cost" : {
@@ -292,11 +272,11 @@
 						"wood" : 5,
 						"ore" : 5
 					},
-					"requires" : [ "fort" ],
-					
+					"requires" : [
+						"fort"
+					]
 				},
-				"dwelling2" :
-				{
+				"dwelling2" : {
 					"description" : "雪人允许你招募圣诞精怪。",
 					"name" : "雪人",
 					"cost" : {
@@ -304,22 +284,22 @@
 						"wood" : 5,
 						"ore" : 5
 					},
-					"requires" : [ "dwelling1" ],
-					
+					"requires" : [
+						"dwelling1"
+					]
 				},
-				"dwelling3" :
-				{
+				"dwelling3" : {
 					"description" : "驴棚允许你招募雪驴。",
 					"name" : "驴棚",
 					"cost" : {
 						"gold" : 1500,
 						"wood" : 5
 					},
-					"requires" : [ "dwelling2" ],
-					
+					"requires" : [
+						"dwelling2"
+					]
 				},
-				"dwelling4" :
-				{
+				"dwelling4" : {
 					"description" : "伯利恒之星允许你招募圣诞灵光。",
 					"name" : "伯利恒之星",
 					"cost" : {
@@ -327,22 +307,22 @@
 						"gold" : 2500,
 						"ore" : 10
 					},
-					"requires" : [  "dwelling2" ],
-					
+					"requires" : [
+						"dwelling2"
+					]
 				},
-				"dwelling5" :
-				{
+				"dwelling5" : {
 					"description" : "驯鹿团队允许你招募驯鹿。",
 					"name" : "驯鹿团队",
 					"cost" : {
 						"gold" : 3000,
 						"wood" : 15
 					},
-					"requires" : [ "dwelling3" ],
-					
+					"requires" : [
+						"dwelling3"
+					]
 				},
-				"dwelling6" :
-				{
+				"dwelling6" : {
 					"description" : "圣诞树允许你招募圣诞树精。",
 					"name" : "圣诞树",
 					"cost" : {
@@ -354,11 +334,11 @@
 						"gems" : 5,
 						"mercury" : 3
 					},
-					"requires" : [ "dwelling4" ],
-					
+					"requires" : [
+						"dwelling4"
+					]
 				},
-				"dwelling7" :
-				{
+				"dwelling7" : {
 					"description" : "圣诞雪橇允许你招募圣诞学徒。",
 					"name" : "圣诞雪橇",
 					"cost" : {
@@ -367,33 +347,37 @@
 						"gems" : 10,
 						"mercury" : 10
 					},
-					"requires" : [ "allOf", ["dwelling5"], ["dwelling6"] ],
-					
+					"requires" : [
+						"allOf",
+						[
+							"dwelling5"
+						],
+						[
+							"dwelling6"
+						]
+					]
 				},
-				"dwellingUpgrade1" :
-				{
+				"dwellingUpgrade1" : {
 					"description" : "高级圣诞彩灯允许你招募圣诞仙子。",
 					"name" : "高级圣诞彩灯",
 					"cost" : {
 						"gold" : 1000,
 						"wood" : 5
 					},
-					
+
 					"upgrades" : "dwelling1"
 				},
-				"dwellingUpgrade2" :
-				{
+				"dwellingUpgrade2" : {
 					"description" : "高级雪人允许你招募圣诞妖精。",
 					"name" : "高级雪人",
 					"cost" : {
 						"gold" : 1200,
 						"ore" : 5
 					},
-					
+
 					"upgrades" : "dwelling2"
 				},
-				"dwellingUpgrade3" :
-				{
+				"dwellingUpgrade3" : {
 					"description" : "高级驴棚允许你招募黑驴。",
 					"name" : "高级驴棚",
 					"cost" : {
@@ -401,11 +385,10 @@
 						"wood" : 5,
 						"crystal" : 3
 					},
-					
+
 					"upgrades" : "dwelling3"
 				},
-				"dwellingUpgrade4" :
-				{
+				"dwellingUpgrade4" : {
 					"description" : "高级伯利恒之星允许你招募圣诞星光。",
 					"name" : "高级伯利恒之星",
 					"cost" : {
@@ -413,12 +396,13 @@
 						"gold" : 2500,
 						"ore" : 10
 					},
-					
-					"requires" : [ "mageGuild2" ],
+
+					"requires" : [
+						"mageGuild2"
+					],
 					"upgrades" : "dwelling4"
 				},
-				"dwellingUpgrade5" :
-				{
+				"dwellingUpgrade5" : {
 					"description" : "高级驯鹿团队允许你招募圣诞驯鹿。",
 					"name" : "高级驯鹿团队",
 					"cost" : {
@@ -426,13 +410,15 @@
 						"gold" : 2000,
 						"sulfur" : 5
 					},
-					
-					"requires" : [ "citadel" ],
+
+					"requires" : [
+						"citadel"
+					],
 					"upgrades" : "dwelling5"
 				},
 
 				//"dwellingUpgrade6" :
-				//{	
+				//{
 				//	"description" : "Christmas Tree allow to recruit Christmas Treants.",
 				//	"name" : "Christmas Tree",
 				//	"cost" : {
@@ -445,13 +431,11 @@
 				//		"mercury" : 3
 				//	},
 				//	"requires" : [  "dwellingUpgrade6" ],
-					//"upgrades":"dwelling6",
-				//	
+				//"upgrades":"dwelling6",
+				//
 				//	},
 
-
-				"dwellingUpgrade7" :
-				{
+				"dwellingUpgrade7" : {
 					"description" : "高级圣诞雪橇允许你招募圣诞老人。",
 					"name" : "高级圣诞雪橇",
 					"cost" : {
@@ -460,12 +444,13 @@
 						"wood" : 15,
 						"mercury" : 10
 					},
-					
-					"requires" : [ "mageGuild2" ],
+
+					"requires" : [
+						"mageGuild2"
+					],
 					"upgrades" : "dwelling7"
 				},
-				"donkeys2ndUpgr" :
-				{
+				"donkeys2ndUpgr" : {
 					"description" : "圣诞驴棚允许你招募白驴。",
 					"name" : "圣诞驴棚",
 					"cost" : {
@@ -473,23 +458,23 @@
 						"wood" : 5,
 						"crystal" : 3
 					},
-					
+
 					"upgrades" : "dwellingUpgrade3"
-				},
-//				"santas2ndUpgr" :
-//				{
-//					"description" : "圣诞团队允许你招募圣诞宗师。",
-//					"name" : "圣诞团队",
-//					"cost" : {
-//						"gems" : 15,
-//						"gold" : 20000,
-//						"wood" : 15,
-//						"mercury" : 10
-//					},
-//					
-//					"requires" : [ "mageGuild3" ],
-//					"upgrades" : "dwellingUpgrade7"
-//				}
+				}
+				//				"santas2ndUpgr" :
+				//				{
+				//					"description" : "圣诞团队允许你招募圣诞宗师。",
+				//					"name" : "圣诞团队",
+				//					"cost" : {
+				//						"gems" : 15,
+				//						"gold" : 20000,
+				//						"wood" : 15,
+				//						"mercury" : 10
+				//					},
+				//
+				//					"requires" : [ "mageGuild3" ],
+				//					"upgrades" : "dwellingUpgrade7"
+				//				}
 			}
 		}
 	}

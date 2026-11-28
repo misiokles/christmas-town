@@ -1,31 +1,26 @@
 {
-	"frauberta" : 
-	{
+	"frauberta" : {
 		"class" : "christmasspirit",
 		"female" : true,
-		
-		"texts" :
-		{
+
+		"texts" : {
 			"name" : "贝塔夫人",
 			"biography" : "贝塔夫人曾是德国南部阿尔卑斯异教国家的女神。她名字的意思是光明者，可能与Berchtentag这个名字有亲缘关系，意思是主显节的盛宴。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "英雄冒险地图视野半径+3。",
 				"tooltip" : "技能加成：侦查术",
 				"name" : "侦察术"
 			}
 		},
 
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "christmas/heroes/frauberta/spec-small.png",
 			"specialtyLarge" : "christmas/heroes/frauberta/spec-large.png",
 			"large" : "christmas/heroes/frauberta/portrait-large.png",
-			"small" : "christmas/heroes/frauberta/portrait-small.png",
+			"small" : "christmas/heroes/frauberta/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "fairy",
 				"max" : 30,
@@ -42,21 +37,19 @@
 				"min" : 4
 			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "advanced",
 				"skill" : "scouting"
 			}
 		],
-		
-		"specialty": //+3 tiles sight radius
-		{
-			"bonuses":
-			{
-				"sight": {
-					"type": "SIGHT_RADIUS",
-					"val": 3
+
+		//+3 tiles sight radius
+		"specialty" : {
+			"bonuses" : {
+				"sight" : {
+					"type" : "SIGHT_RADIUS",
+					"val" : 3
 				}
 			}
 		}

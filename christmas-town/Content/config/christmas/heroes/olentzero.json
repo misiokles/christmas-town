@@ -1,30 +1,25 @@
 {
-	"olentzero" :
-	{
+	"olentzero" : {
 		"class" : "christmasspirit",
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "奥伦杰罗",
 			"biography" : "巴斯克的奥伦杰罗每年十二月二十四号深夜来到城里，为孩子送礼。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "达到4级以后提高圣诞灵光或圣诞星光的攻击力与防御力。",
 				"tooltip" : "生物强化：圣诞灵光",
 				"name" : "圣诞灵光"
 			}
 		},
-		
-		"images" :
-		{
+
+		"images" : {
 			"specialtySmall" : "christmas/heroes/olentzero/spec-small.png",
 			"specialtyLarge" : "christmas/heroes/olentzero/spec-large.png",
 			"large" : "christmas/heroes/olentzero/portrait-large.png",
-			"small" : "christmas/heroes/olentzero/portrait-small.png",
+			"small" : "christmas/heroes/olentzero/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "fairy",
 				"max" : 30,
@@ -42,8 +37,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "tactics"
@@ -53,9 +47,9 @@
 				"skill" : "firstAid"
 			}
 		],
-		
-		"specialty": //christmaslight
-		{
+
+		//christmaslight
+		"specialty" : {
 			"creature" : "christmaslight"
 		}
 	}

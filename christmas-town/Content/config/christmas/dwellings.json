@@ -3,78 +3,133 @@
 		"types" : {
 			"dwelling1" : {
 				"name" : "圣诞彩灯",
-				"creatures" : [[ "fairy" ]],
+				"creatures" : [
+					[
+						"fairy"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "christmas/map/dwelling-1.def",
-						"mask" : [ "VVV", "BBB", "BAB" ],
+						"mask" : [
+							"VVV",
+							"BBB",
+							"BAB"
+						]
 					}
 				}
 			},
 			"dwelling2" : {
 				"name" : "雪人",
-				"creatures" : [[ "christmasgremlin" ]],
+				"creatures" : [
+					[
+						"christmasgremlin"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "christmas/map/dwelling-2.def",
-						"mask" : [ "VVV", "BBB", "BAB" ],
-
+						"mask" : [
+							"VVV",
+							"BBB",
+							"BAB"
+						]
 					}
 				}
 			},
 			"dwelling3" : {
 				"name" : "驴棚",
-				"creatures" : [[ "donkey" ]],
+				"creatures" : [
+					[
+						"donkey"
+					]
+				],
 				"templates" : {
-					"default" : {	
+					"default" : {
 						"animation" : "christmas/map/dwelling-3.def",
-						"mask" : [ "VVV", "VVV", "BAB" ],
+						"mask" : [
+							"VVV",
+							"VVV",
+							"BAB"
+						]
 					}
 				}
 			},
 			"dwelling4" : {
 				"name" : "伯利恒之星",
-				"creatures" : [[ "christmaslight" ]],
+				"creatures" : [
+					[
+						"christmaslight"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "christmas/map/dwelling-4.def",
-						"mask" : [ "VVV", "VVV", "BAB" ],
+						"mask" : [
+							"VVV",
+							"VVV",
+							"BAB"
+						]
 					}
 				}
 			},
 			"dwelling5" : {
 				"name" : "驯鹿团队",
-				"creatures" : [[ "reindeer" ]],
+				"creatures" : [
+					[
+						"reindeer"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "christmas/map/dwelling-5.def",
-						"mask" : [ "VVV", "VVV", "BAB" ],
+						"mask" : [
+							"VVV",
+							"VVV",
+							"BAB"
+						]
 					}
 				}
 			},
 			"dwelling6" : {
 				"name" : "圣诞树",
-				"creatures" : [[ "christmastreant" ]],
+				"creatures" : [
+					[
+						"christmastreant"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "christmas/map/dwelling-6.def",
-						"mask" : [ "VVV", "VVV", "BAB" ],
+						"mask" : [
+							"VVV",
+							"VVV",
+							"BAB"
+						]
 					}
 				}
 			},
 			"dwelling7" : {
 				"name" : "圣诞雪橇",
-				"creatures" : [[ "santaacolyte" ]],
+				"creatures" : [
+					[
+						"santaacolyte"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "christmas/map/dwelling-7.def",
-						"mask" : [ "VVV", "VVV", "BAB" ],
+						"mask" : [
+							"VVV",
+							"VVV",
+							"BAB"
+						]
 					}
 				}
 			}
-		}		
+		}
 	}
 }

@@ -1,30 +1,25 @@
 {
-	"rudolph" :
-	{
+	"rudolph" : {
 		"class" : "deer",
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "鲁道夫",
 			"biography" : "红鼻子驯鹿鲁道夫是圣诞老人的第9只驯鹿。他也是在圣诞节前夕拉着圣诞老人雪橇的驯鹿。他鼻子的亮度非常好，可以穿过恶劣的冬季天气照亮团队的行进路径。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "达到5级以后提高驯鹿或圣诞驯鹿的攻击力与防御力。",
 				"tooltip" : "生物强化：驯鹿",
 				"name" : "驯鹿"
 			}
 		},
-		
-		"images" :
-		{
+
+		"images" : {
 			"specialtySmall" : "christmas/heroes/rudolph/spec-small.png",
 			"specialtyLarge" : "christmas/heroes/rudolph/spec-large.png",
 			"large" : "christmas/heroes/rudolph/portrait-large.png",
-			"small" : "christmas/heroes/rudolph/portrait-small.png",
+			"small" : "christmas/heroes/rudolph/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "fairy",
 				"max" : 30,
@@ -42,8 +37,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "pathfinding"
@@ -53,11 +47,10 @@
 				"skill" : "logistics"
 			}
 		],
-		
-		"specialty": //reindeer
-		{
+
+		//reindeer
+		"specialty" : {
 			"creature" : "reindeer"
 		}
 	}
 }
-

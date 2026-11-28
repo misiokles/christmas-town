@@ -1,36 +1,30 @@
 {
-	"snowman" :
-	{
+	"snowman" : {
 		"class" : "snowman",
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "弗罗斯蒂",
 			"biography" : "人们传说，雪人弗罗斯蒂是一部童话故事。他是由雪做成的，但孩子们知道他有一天会活过来。他们发现那个旧丝帽肯定有一些魔力，因为当他们把它放在弗罗斯蒂头上时，他开始跳舞！",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "使用霹雳寒冰魔法时效果大增，但还要取决于英雄级别与目标级别之差(目标的级别越低，效果越好)。",
 				"tooltip" : "魔法增强：霹雳寒冰",
 				"name" : "霹雳寒冰"
 			}
 		},
-		
-		"images" :
-		{
+
+		"images" : {
 			"specialtySmall" : "christmas/heroes/snowman/spec-small.png",
 			"specialtyLarge" : "christmas/heroes/snowman/spec-large.png",
 			"large" : "christmas/heroes/snowman/portrait-large.png",
-			"small" : "christmas/heroes/snowman/portrait-small.png",
+			"small" : "christmas/heroes/snowman/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"frostRing",
 			"iceBolt"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "fairy",
 				"max" : 30,
@@ -48,8 +42,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -59,9 +52,9 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
-		"specialty": //Ice Bolt, Solmyr-like
-		{
+
+		//Ice Bolt, Solmyr-like
+		"specialty" : {
 			"bonuses" : {
 				"iceBolt" : {
 					"subtype" : "spell.iceBolt",

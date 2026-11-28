@@ -1,13 +1,10 @@
 {
-	"christmasfairy":
-	{
-		"name" :
-		{
+	"christmasfairy" : {
+		"name" : {
 			"plural" : "圣诞仙子",
 			"singular" : "圣诞仙子"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 30,
 			"min" : 20
 		},
@@ -16,90 +13,121 @@
 		"fightValue" : 27,
 		"attack" : 3,
 		"defense" : 1,
-		"damage" :
-		{
+		"damage" : {
 			"max" : 3,
-			"min" : 1 
+			"min" : 1
 		},
 		"hitPoints" : 3,
 		"speed" : 10,
 		"level" : 1,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 30
 		},
 		"growth" : 20,
 		"horde" : 20,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "christmas/battle/christmasfairy.def",
 			"map" : "christmas/map/achristmasfairy.def",
 			"iconSmall" : "christmas/iconsSmall/CPRSchristmasfairy.bmp",
 			"iconLarge" : "christmas/iconsBig/CPrLchristmasfairy.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
-"idle" : 10.00
-			},
-        },		
-		"sound" :
-		{
+				"idle" : 10.0
+			}
+		},
+		"sound" : {
 			"attack" : "christmas/sprtATTK.wav",
 			"defend" : "christmas/sprtDFND.wav",
 			"killed" : "christmas/sprtKILL.wav",
 			"move" : "christmas/sprtMOVE.wav",
 			"wince" : "christmas/sprtWNCE.wav"
 		},
-		
-		"abilities" :
-		{
-"ability1":
-			{
+
+		"abilities" : {
+			"ability1" : {
 				"type" : "FLYING"
 			},
-"ability2":
-			{
+			"ability2" : {
 				"type" : "ADDITIONAL_ATTACK",
 				"val" : 1
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL",
 					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 0, 1, 1, 1, 1, 2, 2, 2, 2, 3 ]
-			},	
+				"values" : [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.defence",
 					"type" : "PRIMARY_SKILL",
 					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 1, 1, 1, 2, 2, 2, 2, 3, 3 ]
-			},	
+				"values" : [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin", //min
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 2, 2, 2 ]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMax", //max
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 0, 1, 1, 1, 1, 2, 2, 2, 2 ]
+				"values" : [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
 			}
 		]
 	}

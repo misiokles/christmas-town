@@ -1,30 +1,25 @@
 {
-	"dedmoroz" :
-	{
+	"dedmoroz" : {
 		"class" : "christmasspirit",
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "弗罗斯特父亲",
 			"biography" : "弗罗斯特父亲扮演与圣诞老人类似的角色，他名字的字面意义是霜冻老人。据说弗罗斯特父亲为孩子们带来礼物，然而，与圣诞老人不同，这些礼物通常是在除夕派对和其他新年庆祝活动上亲自送达。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "达到7级以后提高圣诞学徒、圣诞老人或圣诞宗师的攻击力与防御力。",
 				"tooltip" : "生物强化：圣诞老人",
 				"name" : "圣诞老人"
 			}
 		},
-		
-		"images" :
-		{
+
+		"images" : {
 			"specialtySmall" : "christmas/heroes/dedmoroz/spec-small.png",
 			"specialtyLarge" : "christmas/heroes/dedmoroz/spec-large.png",
 			"large" : "christmas/heroes/dedmoroz/portrait-large.png",
-			"small" : "christmas/heroes/dedmoroz/portrait-small.png",
+			"small" : "christmas/heroes/dedmoroz/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "fairy",
 				"max" : 30,
@@ -42,8 +37,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "diplomacy"
@@ -53,10 +47,10 @@
 				"skill" : "sorcery"
 			}
 		],
-		
-		"specialty": //santaacolyte
-		{
+
+		//santaacolyte
+		"specialty" : {
 			"creature" : "santaacolyte"
-		} 
+		}
 	}
 }

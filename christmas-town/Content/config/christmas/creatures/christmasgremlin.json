@@ -1,126 +1,162 @@
 {
-	"christmasgremlin":
-	{
-		"name" :
-		{
+	"christmasgremlin" : {
+		"name" : {
 			"plural" : "圣诞精怪",
 			"singular" : "圣诞精怪"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 30,
 			"min" : 16
 		},
 		"faction" : "christmas",
-		"upgrades":
-		[
+		"upgrades" : [
 			"truesantagremlin"
 		],
 		"aiValue" : 175,
 		"fightValue" : 175,
 		"attack" : 4,
 		"defense" : 6,
-		"damage" :
-		{
+		"damage" : {
 			"max" : 5,
-			"min" : 3 
+			"min" : 3
 		},
 		"hitPoints" : 12,
 		"speed" : 5,
 		"level" : 2,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 95
 		},
 		"growth" : 9,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "christmas/battle/christmasgremlin.def",
 			"map" : "christmas/map/achristmasgremlin.def",
 			"iconSmall" : "christmas/iconsSmall/CPRSchristmasgremlin.bmp",
 			"iconLarge" : "christmas/iconsBig/CPrLchristmasgremlin.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
-"idle" : 10.00
-			},
-        },		
-		"sound" :
-		{
+				"idle" : 10.0
+			}
+		},
+		"sound" : {
 			"attack" : "christmas/agrmATTK.wav",
 			"defend" : "christmas/agrmDFND.wav",
 			"killed" : "christmas/agrmKILL.wav",
 			"move" : "christmas/agrmMOVE.wav",
 			"wince" : "christmas/agrmWNCE.wav"
 		},
-		
-		"abilities" :
-		{
-"ability1":
-			{
+
+		"abilities" : {
+			"ability1" : {
 				"type" : "UNLIMITED_RETALIATIONS"
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-
 				},
-				"values" : [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 5 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-
-				},
-				"values" : [ 1, 1, 2, 2, 3, 3, 4, 4, 5, 5 ]
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+				},
+				"values" : [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 1, 2, 2, 3, 3, 4, 4, 5 ]
+				"values" : [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 1 ]
-			},
-//			{
-//				"bonus" : 
-//				{
-//					"type" : "SUMMON_GUARDIANS",
-//				},
-//				"values" : [ 10, 20, 30, 40, 5, 10, 20, 30, 40, 50 ]
-//			},
-//			{
-//				"bonus" : 
-//				{
-//					"type" : "SUMMON_GUARDIANS",
-//					"subtype" : "creature.masterGremlin",
-//				},
-//				"values" : [ false, false, false, false, true, true, true, true, true, true ]
-//			}
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+			//			{
+			//				"bonus" :
+			//				{
+			//					"type" : "SUMMON_GUARDIANS",
+			//				},
+			//				"values" : [ 10, 20, 30, 40, 5, 10, 20, 30, 40, 50 ]
+			//			},
+			//			{
+			//				"bonus" :
+			//				{
+			//					"type" : "SUMMON_GUARDIANS",
+			//					"subtype" : "creature.masterGremlin",
+			//				},
+			//				"values" : [ false, false, false, false, true, true, true, true, true, true ]
+			//			}
 		]
 	}
 }

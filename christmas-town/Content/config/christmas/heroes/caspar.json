@@ -1,30 +1,25 @@
 {
-	"caspar" : 
-	{
+	"caspar" : {
 		"class" : "wiseman",
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "卡斯帕",
 			"biography" : "东方三智者之一，印度学者。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在智慧术上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：智慧术",
 				"name" : "智慧术"
 			}
 		},
-		
-		"images" :
-		{
+
+		"images" : {
 			"specialtySmall" : "christmas/heroes/caspar/spec-small.png",
 			"specialtyLarge" : "christmas/heroes/caspar/spec-large.png",
 			"large" : "christmas/heroes/caspar/portrait-large.png",
-			"small" : "christmas/heroes/caspar/portrait-small.png",
+			"small" : "christmas/heroes/caspar/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "fairy",
 				"max" : 30,
@@ -42,8 +37,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -53,19 +47,18 @@
 				"skill" : "scholar"
 			}
 		],
-		
-		"specialty": { //wisdom
-			"bonuses": {
-				"wisdom": {
+
+		"specialty" : {
+			//wisdom
+			"bonuses" : {
+				"wisdom" : {
 					"targetSourceType" : "SECONDARY_SKILL",
 					"type" : "MAX_LEARNABLE_SPELL_LEVEL",
 					"valueType" : "PERCENT_TO_TARGET_TYPE",
-					"val": 5,
+					"val" : 5,
 					"updater" : "TIMES_HERO_LEVEL"
 				}
 			}
 		}
 	}
 }
-
-

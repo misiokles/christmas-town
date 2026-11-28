@@ -1,13 +1,10 @@
 {
-	"christmasgremlinalpha":
-	{
-		"name" :
-		{
+	"christmasgremlinalpha" : {
+		"name" : {
 			"plural" : "圣诞妖怪",
 			"singular" : "圣诞妖怪"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 25,
 			"min" : 16
 		},
@@ -17,34 +14,29 @@
 		"fightValue" : 1000,
 		"attack" : 5,
 		"defense" : 5,
-		"damage" :
-		{
+		"damage" : {
 			"max" : 10,
-			"min" : 10 
+			"min" : 10
 		},
 		"hitPoints" : 50,
 		"speed" : 5,
 		"shots" : 24,
 		"level" : 0,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 140
 		},
 		"growth" : 9,
-		"hasDoubleWeek": false,
-		"graphics" :
-		{
+		"hasDoubleWeek" : false,
+		"graphics" : {
 			"animation" : "christmas/battle/truesantagremlin.def",
-//			"map" : "christmas/map/atruesantagremlin.def",
+			//			"map" : "christmas/map/atruesantagremlin.def",
 			"iconSmall" : "christmas/iconsSmall/CPRStruesantagremlin.bmp",
 			"iconLarge" : "christmas/iconsBig/CPrLtruesantagremlin.bmp",
 			"timeBetweenFidgets" : 1,
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "christmas/battle/projectile/gremlinshot.DEF",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 41,
 					"upperY" : -92,
 					"middleX" : 58,
@@ -52,17 +44,28 @@
 					"lowerX" : 29,
 					"lowerY" : -14
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			},
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
-"idle" : 10.00
-			},
-        },		
-		"sound" :
-		{
+				"idle" : 10.0
+			}
+		},
+		"sound" : {
 			"attack" : "christmas/agrmATTK.wav",
 			"defend" : "christmas/agrmDFND.wav",
 			"killed" : "christmas/agrmKILL.wav",
@@ -70,41 +73,33 @@
 			"shoot" : "christmas/agrmshot.wav",
 			"wince" : "christmas/agrmWNCE.wav"
 		},
-		
-		"abilities" :
-		{
-		"canShoot" :
-			{
+
+		"abilities" : {
+			"canShoot" : {
 				"type" : "SHOOTER"
 			},
-			"magicResistance" :
-			{
+			"magicResistance" : {
 				"type" : "MAGIC_RESISTANCE",
 				"val" : 5
 			},
-			"castsAmount" :
-			{
+			"castsAmount" : {
 				"type" : "CASTS",
 				"val" : 1
 			},
-			"enchant" :
-			{
+			"enchant" : {
 				"type" : "CREATURE_ENCHANT_POWER",
 				"val" : 1
 			},
-			"spellpower" :
-			{
+			"spellpower" : {
 				"type" : "CREATURE_SPELL_POWER",
 				"val" : 100
 			},
-			"canCast" :
-			{
+			"canCast" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.bloodlust",
 				"val" : 3
 			},
-			"noMeleePenalty" :
-			{
+			"noMeleePenalty" : {
 				"type" : "NO_MELEE_PENALTY"
 			}
 		}

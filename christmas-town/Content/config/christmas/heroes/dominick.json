@@ -1,32 +1,26 @@
 {
-	"dominick" :
-	{
+	"dominick" : {
 		"class" : "deer",
-		
-		"texts" :
-		{
+
+		"texts" : {
 			"name" : "多米尼克",
 			"biography" : "多米尼克是一位帮助圣诞老人为意大利的孩子们带来礼物的驴子，因为驯鹿不能攀登意大利的山丘。当圣诞老人要拜访帕蓬斯时，带着多米尼克就行。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "达到3级以后提高雪驴、黑驴或白驴的攻击力与防御力。",
 				"tooltip" : "生物强化：雪驴",
 				"name" : "雪驴"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "christmas/heroes/dominick/spec-small.png",
 			"specialtyLarge" : "christmas/heroes/dominick/spec-large.png",
 			"large" : "christmas/heroes/dominick/portrait-large.png",
-			"small" : "christmas/heroes/dominick/portrait-small.png",
+			"small" : "christmas/heroes/dominick/portrait-small.png"
 		},
-		"spellbook" :
-		[
+		"spellbook" : [
 			"dispel"
 		],
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "fairy",
 				"max" : 30,
@@ -44,17 +38,16 @@
 			}
 		],
 
-		"skills" : 
-		[
+		"skills" : [
 			{
 				"level" : "advanced",
 				"skill" : "resistance"
 			}
 		],
-		
-		"specialty": //donkey
-		{
+
+		//donkey
+		"specialty" : {
 			"creature" : "donkey"
-		} 
+		}
 	}
 }

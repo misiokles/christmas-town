@@ -1,35 +1,29 @@
 {
-	"yulecat" :
-	{
+	"yulecat" : {
 		"class" : "yulecat",
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "尤尔猫",
 			"biography" : "尤尔猫是来自冰岛民间传说的怪物，据说在圣诞节期间潜伏在白雪皑皑的乡村里的一只巨大而恶毒的猫妖吃掉了圣诞夜前没有收到任何新衣服的人。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在进攻术上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：进攻术",
 				"name" : "进攻术"
 			}
 		},
-		
-		"images" :
-		{
+
+		"images" : {
 			"specialtySmall" : "christmas/heroes/yulecat/spec-small.png",
 			"specialtyLarge" : "christmas/heroes/yulecat/spec-large.png",
 			"large" : "christmas/heroes/yulecat/portrait-large.png",
-			"small" : "christmas/heroes/yulecat/portrait-small.png",
+			"small" : "christmas/heroes/yulecat/portrait-small.png"
 		},
-		
-		"spellbook" :
-		[
+
+		"spellbook" : [
 			"bloodlust"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "fairy",
 				"max" : 30,
@@ -57,9 +51,9 @@
 				"skill" : "leadership"
 			}
 		],
-		
-		"specialty": //offense
-		{
+
+		//offense
+		"specialty" : {
 			"bonuses" : {
 				"offence" : {
 					"subtype" : "damageTypeMelee",

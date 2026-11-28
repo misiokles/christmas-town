@@ -1,30 +1,25 @@
 {
-	"grinch" :
-	{
+	"grinch" : {
 		"class" : "christmasspirit",
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "圣诞怪杰",
 			"biography" : "格林奇是由苏斯博士创作的虚构角色。他首次出现在1957年儿童书“格林奇如何偷走圣诞节”的反英雄中！这个角色的狡猾，反节日精神导致了格林奇这个术语的出现。事实上，真人电影《The Book of Who》中的一份文件指出，当圣诞精神短缺时，Grinchy一词将适用。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "达到2级以后提高圣诞精怪或圣诞妖精的攻击力与防御力。",
 				"tooltip" : "生物强化：圣诞精怪",
 				"name" : "圣诞精怪"
 			}
 		},
-		
-		"images" :
-		{
+
+		"images" : {
 			"specialtySmall" : "christmas/heroes/grinch/spec-small.png",
 			"specialtyLarge" : "christmas/heroes/grinch/spec-large.png",
 			"large" : "christmas/heroes/grinch/portrait-large.png",
-			"small" : "christmas/heroes/grinch/portrait-small.png",
+			"small" : "christmas/heroes/grinch/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "christmasgremlin",
 				"max" : 10,
@@ -42,8 +37,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "archery"
@@ -53,11 +47,10 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
-		"specialty": //truesantagremlin
-		{
+
+		//truesantagremlin
+		"specialty" : {
 			"creature" : "christmasgremlin"
 		}
 	}
 }
-

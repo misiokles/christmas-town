@@ -1,35 +1,29 @@
 {
-	"befana" :
-	{
+	"befana" : {
 		"class" : "christmasspirit",
 		"female" : true,
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "贝法娜",
 			"biography" : "贝法娜是一位老妇人，她在主显节前夕向整个意大利的儿童送礼，以圣诞老人的方式。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在魔力上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：魔力",
 				"name" : "魔力"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "christmas/heroes/befana/spec-small.png",
 			"specialtyLarge" : "christmas/heroes/befana/spec-large.png",
 			"large" : "christmas/heroes/befana/portrait-large.png",
-			"small" : "christmas/heroes/befana/portrait-small.png",
+			"small" : "christmas/heroes/befana/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"iceBolt"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "fairy",
 				"max" : 30,
@@ -47,8 +41,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -58,16 +51,16 @@
 				"skill" : "sorcery"
 			}
 		],
-		
-		"specialty": {//sorcery bonus
-			"bonuses":
-			{
-				"sorcery": {
+
+		"specialty" : {
+			//sorcery bonus
+			"bonuses" : {
+				"sorcery" : {
 					"subtype" : "any",
 					"targetSourceType" : "SECONDARY_SKILL",
 					"type" : "SPELL_DAMAGE",
 					"valueType" : "PERCENT_TO_TARGET_TYPE",
-					"val": 5,
+					"val" : 5,
 					"updater" : "TIMES_HERO_LEVEL"
 				}
 			}

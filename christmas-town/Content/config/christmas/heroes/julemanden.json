@@ -1,35 +1,29 @@
 {
-	"julemanden" :
-	{
+	"julemanden" : {
 		"class" : "christmasspirit",
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "乔鲁曼登",
 			"biography" : "Julemanden可以直接翻译成尤尔人或圣诞人。乔鲁曼登是一个神话般的人物，据说他在圣诞节前夕为丹麦的孩子们带来圣诞礼物。与圣诞老人的主要区别在于乔鲁曼登住在格陵兰，喜欢risengrod，这是一种带肉桂糖的大米布丁，上面放了一片黄油，并且得到丹麦精灵妮茜的协助。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在急救术上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：急救术",
 				"name" : "急救术"
 			}
 		},
-		
-		"images" :
-		{
+
+		"images" : {
 			"specialtySmall" : "christmas/heroes/julemanden/spec-small.png",
 			"specialtyLarge" : "christmas/heroes/julemanden/spec-large.png",
 			"large" : "christmas/heroes/julemanden/portrait-large.png",
-			"small" : "christmas/heroes/julemanden/portrait-small.png",
+			"small" : "christmas/heroes/julemanden/portrait-small.png"
 		},
-		
-		"spellbook" :
-		[
+
+		"spellbook" : [
 			"cure"
 		],
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "fairy",
 				"max" : 30,
@@ -57,9 +51,9 @@
 				"skill" : "waterMagic"
 			}
 		],
-		
-		"specialty": //firstAid
-		{
+
+		//firstAid
+		"specialty" : {
 			"bonuses" : {
 				"firstAid" : {
 					"subtype" : "spell.firstAid",

@@ -1,29 +1,24 @@
 {
-	"melchior" :
-	{
+	"melchior" : {
 		"class" : "wiseman",
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "曼希沃",
 			"biography" : "东方三智者之一，波斯学者。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "在智力技能上每级得到5%的额外奖励。",
 				"tooltip" : "技能加成：智力",
 				"name" : "智力"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "christmas/heroes/melchior/spec-small.png",
 			"specialtyLarge" : "christmas/heroes/melchior/spec-large.png",
 			"large" : "christmas/heroes/melchior/portrait-large.png",
-			"small" : "christmas/heroes/melchior/portrait-small.png",
+			"small" : "christmas/heroes/melchior/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "fairy",
 				"max" : 30,
@@ -41,8 +36,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -52,9 +46,9 @@
 				"skill" : "intelligence"
 			}
 		],
-		
-		"specialty": //intelligence bonus
-		{
+
+		//intelligence bonus
+		"specialty" : {
 			"bonuses" : {
 				"intelligence" : {
 					"targetSourceType" : "SECONDARY_SKILL",
@@ -67,4 +61,3 @@
 		}
 	}
 }
-

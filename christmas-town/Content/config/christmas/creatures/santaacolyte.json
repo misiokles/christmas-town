@@ -1,59 +1,49 @@
 {
-	"santaacolyte":
-	{
-		"name" :
-		{
+	"santaacolyte" : {
+		"name" : {
 			"plural" : "圣诞学徒",
 			"singular" : "圣诞学徒"
 		},
-		"advMapAmount" :
-		{
+		"advMapAmount" : {
 			"max" : 10,
 			"min" : 4
 		},
 		"faction" : "christmas",
-		"upgrades":
-		[
+		"upgrades" : [
 			"santaclaus"
 		],
 		"aiValue" : 5000,
 		"fightValue" : 5000,
 		"attack" : 23,
 		"defense" : 18,
-		"damage" :
-		{
+		"damage" : {
 			"max" : 45,
-			"min" : 35 
+			"min" : 35
 		},
 		"hitPoints" : 150,
 		"speed" : 8,
 		"shots" : 12,
 		"level" : 7,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 2500,
 			"gems" : 1
 		},
 		"growth" : 1,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "christmas/battle/santaacolyte.def",
 			"map" : "christmas/map/asantaacolyte.def",
 			"iconSmall" : "christmas/iconsSmall/CPRSsantaacolyte.bmp",
 			"iconLarge" : "christmas/iconsBig/CPrLsantaacolyte.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1,
 				"attack" : 1,
-"idle" : 10.00
+				"idle" : 10.0
 			},
-			"missile" :
-			{
+			"missile" : {
 				"projectile" : "christmas/battle/projectile/santashot.DEF",
 				"attackClimaxFrame" : 7,
-				"offset" :
-				{
+				"offset" : {
 					"upperX" : 41,
 					"upperY" : -92,
 					"middleX" : 58,
@@ -61,11 +51,23 @@
 					"lowerX" : 29,
 					"lowerY" : -14
 				},
-				"frameAngles" : [90, 72, 45, 27, 0, -27, -45, -72, -90, 0, 0, 0]
+				"frameAngles" : [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
 			}
-        },
-		"sound" :
-		{
+		},
+		"sound" : {
 			"attack" : "christmas/amagATTK.wav",
 			"defend" : "christmas/amagDFND.wav",
 			"killed" : "christmas/amagKILL.wav",
@@ -73,67 +75,100 @@
 			"shoot" : "christmas/amagSHOT.wav",
 			"wince" : "christmas/amagWNCE.wav"
 		},
-		
-		"abilities" :
-		{
-"KING2" :
-			{
+
+		"abilities" : {
+			"KING2" : {
 				"type" : "KING",
 				"val" : 2
 			},
-"ability1":
-			{
+			"ability1" : {
 				"type" : "SHOOTER"
 			},
-"ability2":
-			{
+			"ability2" : {
 				"type" : "NO_DISTANCE_PENALTY"
 			},
-"ability3":
-			{
+			"ability3" : {
 				"type" : "CHANGES_SPELL_COST_FOR_ALLY",
 				"val" : 2
 			},
-"ability4":
-			{
+			"ability4" : {
 				"type" : "NO_MELEE_PENALTY"
 			}
 		},
-		"stackExperience" :
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
 			}
 		]
 	}

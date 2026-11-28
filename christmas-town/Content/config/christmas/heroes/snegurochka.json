@@ -1,31 +1,26 @@
 {
-	"snegurochka" :
-	{
+	"snegurochka" : {
 		"class" : "christmasspirit",
 		"female" : true,
 
-		"texts" :
-		{
+		"texts" : {
 			"name" : "雪处女",
 			"biography" : "雪处女，或雪少女，是弗罗斯特父亲的孙女，在儿童新年派对期间派送礼物的助手。",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "达到1级以后提高仙子或圣诞仙子的攻击力与防御力。",
 				"tooltip" : "生物强化：仙子",
 				"name" : "仙子"
 			}
 		},
-		
-		"images" :
-		{
+
+		"images" : {
 			"specialtySmall" : "christmas/heroes/snegurochka/spec-small.png",
 			"specialtyLarge" : "christmas/heroes/snegurochka/spec-large.png",
 			"large" : "christmas/heroes/snegurochka/portrait-large.png",
-			"small" : "christmas/heroes/snegurochka/portrait-small.png",
+			"small" : "christmas/heroes/snegurochka/portrait-small.png"
 		},
 
-		"army" :
-		[
+		"army" : [
 			{
 				"creature" : "fairy",
 				"max" : 25,
@@ -43,8 +38,7 @@
 			}
 		],
 
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "sorcery"
@@ -54,9 +48,9 @@
 				"skill" : "luck"
 			}
 		],
-		
-		"specialty": //fairy
-		{
+
+		//fairy
+		"specialty" : {
 			"creature" : "fairy"
 		}
 	}
