@@ -192,6 +192,7 @@
 					"warMachine" : "firstAidTent"
 				},
 				"hordeSnowfairies" : {
+					"id" : 18,
 					"description" : "圣诞花环使仙子和圣诞仙子的周产量+10。",
 					"name" : "圣诞花环",
 					"cost" : {
@@ -201,6 +202,7 @@
 					"upgrades" : "dwelling1"
 				},
 				"hordeSnowfairiesUpgr" : {
+					"id" : 19,
 					"description" : "圣诞花环使仙子和圣诞仙子的周产量+10。",
 					"name" : "圣诞花环",
 					"cost" : {
@@ -220,6 +222,7 @@
 					"mode" : "auto"
 				},
 				"christmasdecoration" : {
+					"id" : 17,
 					"description" : "圣诞装饰能让你的主城变得更美。:)",
 					"name" : "圣诞装饰",
 					"cost" : {
@@ -230,6 +233,7 @@
 					]
 				},
 				"hordeReindeers" : {
+					"id" : 24,
 					"description" : "祝福长队使驯鹿和圣诞驯鹿的周产量+2。",
 					"name" : "祝福长队",
 					"cost" : {
@@ -241,6 +245,7 @@
 					"upgrades" : "dwelling5"
 				},
 				"hordeReindeersUpgr" : {
+					"id" : 25,
 					"description" : "祝福长队使驯鹿和圣诞驯鹿的周产量+2。",
 					"name" : "祝福长队",
 					"cost" : {
@@ -265,6 +270,7 @@
 					}
 				},
 				"dwelling1" : {
+					"id" : 30,
 					"description" : "圣诞彩灯允许你招募仙子。",
 					"name" : "圣诞彩灯",
 					"cost" : {
@@ -277,6 +283,7 @@
 					]
 				},
 				"dwelling2" : {
+					"id" : 31,
 					"description" : "雪人允许你招募圣诞精怪。",
 					"name" : "雪人",
 					"cost" : {
@@ -289,6 +296,7 @@
 					]
 				},
 				"dwelling3" : {
+					"id" : 32,
 					"description" : "驴棚允许你招募雪驴。",
 					"name" : "驴棚",
 					"cost" : {
@@ -300,6 +308,7 @@
 					]
 				},
 				"dwelling4" : {
+					"id" : 33,
 					"description" : "伯利恒之星允许你招募圣诞灵光。",
 					"name" : "伯利恒之星",
 					"cost" : {
@@ -312,6 +321,7 @@
 					]
 				},
 				"dwelling5" : {
+					"id" : 34,
 					"description" : "驯鹿团队允许你招募驯鹿。",
 					"name" : "驯鹿团队",
 					"cost" : {
@@ -323,6 +333,7 @@
 					]
 				},
 				"dwelling6" : {
+					"id" : 35,
 					"description" : "圣诞树允许你招募圣诞树精。",
 					"name" : "圣诞树",
 					"cost" : {
@@ -339,6 +350,7 @@
 					]
 				},
 				"dwelling7" : {
+					"id" : 36,
 					"description" : "圣诞雪橇允许你招募圣诞学徒。",
 					"name" : "圣诞雪橇",
 					"cost" : {
@@ -358,6 +370,7 @@
 					]
 				},
 				"dwellingUpgrade1" : {
+					"id" : 37,
 					"description" : "高级圣诞彩灯允许你招募圣诞仙子。",
 					"name" : "高级圣诞彩灯",
 					"cost" : {
@@ -368,6 +381,7 @@
 					"upgrades" : "dwelling1"
 				},
 				"dwellingUpgrade2" : {
+					"id" : 38,
 					"description" : "高级雪人允许你招募圣诞妖精。",
 					"name" : "高级雪人",
 					"cost" : {
@@ -378,6 +392,7 @@
 					"upgrades" : "dwelling2"
 				},
 				"dwellingUpgrade3" : {
+					"id" : 39,
 					"description" : "高级驴棚允许你招募黑驴。",
 					"name" : "高级驴棚",
 					"cost" : {
@@ -389,6 +404,7 @@
 					"upgrades" : "dwelling3"
 				},
 				"dwellingUpgrade4" : {
+					"id" : 40,
 					"description" : "高级伯利恒之星允许你招募圣诞星光。",
 					"name" : "高级伯利恒之星",
 					"cost" : {
@@ -403,6 +419,7 @@
 					"upgrades" : "dwelling4"
 				},
 				"dwellingUpgrade5" : {
+					"id" : 41,
 					"description" : "高级驯鹿团队允许你招募圣诞驯鹿。",
 					"name" : "高级驯鹿团队",
 					"cost" : {
@@ -436,6 +453,7 @@
 				//	},
 
 				"dwellingUpgrade7" : {
+					"id" : 43,
 					"description" : "高级圣诞雪橇允许你招募圣诞老人。",
 					"name" : "高级圣诞雪橇",
 					"cost" : {
@@ -451,6 +469,7 @@
 					"upgrades" : "dwelling7"
 				},
 				"donkeys2ndUpgr" : {
+					"id" : 46,
 					"description" : "圣诞驴棚允许你招募白驴。",
 					"name" : "圣诞驴棚",
 					"cost" : {

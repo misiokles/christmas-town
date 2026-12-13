@@ -13,8 +13,8 @@
 						"animation" : "christmas/map/dwelling-1.def",
 						"mask" : [
 							"VVV",
-							"BBB",
-							"BAB"
+							"VBB",
+							"VAB"
 						]
 					}
 				}
@@ -31,8 +31,8 @@
 						"animation" : "christmas/map/dwelling-2.def",
 						"mask" : [
 							"VVV",
-							"BBB",
-							"BAB"
+							"VBB",
+							"VAB"
 						]
 					}
 				}
@@ -50,7 +50,7 @@
 						"mask" : [
 							"VVV",
 							"VVV",
-							"BAB"
+							"VAB"
 						]
 					}
 				}
@@ -68,7 +68,7 @@
 						"mask" : [
 							"VVV",
 							"VVV",
-							"BAB"
+							"VAB"
 						]
 					}
 				}
@@ -87,7 +87,7 @@
 						"mask" : [
 							"VVV",
 							"VVV",
-							"BAB"
+							"VAB"
 						]
 					}
 				}
@@ -106,7 +106,7 @@
 						"mask" : [
 							"VVV",
 							"VVV",
-							"BAB"
+							"VAB"
 						]
 					}
 				}
@@ -125,7 +125,7 @@
 						"mask" : [
 							"VVV",
 							"VVV",
-							"BAB"
+							"VAB"
 						]
 					}
 				}
