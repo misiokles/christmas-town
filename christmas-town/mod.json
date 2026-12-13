@@ -1,7 +1,14 @@
 {
-	"compatibility" : { "min" : "1.8.0" },
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
 	"changelog" : {
-		"1.7" : ["VCMI 1.8 compatibility and archival configuration cleanup.", "Migrated spell specialty scaling.", "Updated native terrain configuration.", "Corrected adventure map object masks."],
+		"1.7" : [
+			"VCMI 1.8 compatibility and archival configuration cleanup.",
+			"Migrated spell specialty scaling.",
+			"Updated native terrain configuration.",
+			"Corrected adventure map object masks."
+		],
 		"1.6" : [
 			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
 			"Migrated Fearless to FEARFUL with AT_MOST 0."

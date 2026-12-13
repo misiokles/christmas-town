@@ -5,7 +5,9 @@
 			"120px" : "christmas/creature-bg-120px",
 			"130px" : "christmas/creature-bg-130px"
 		},
-		"nativeTerrain" : [ "snow" ],
+		"nativeTerrain" : [
+			"snow"
+		],
 		"alignment" : "good",
 		"boat" : "boatCastle",
 		"town" : {
